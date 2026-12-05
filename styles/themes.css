@@ -1,0 +1,164 @@
+/* Theme 1: Windows 98 Classic (Default) */
+body.theme-win98 {
+    --win-face: #c0c0c0;
+    --win-light: #dfdfdf;
+    --win-hi: #ffffff;
+    --win-dark: #808080;
+    --win-shadow: #404040;
+    --win-text: #000000;
+    --win-title-a: #000080;
+    --win-title-b: #1084d0;
+    --win-title-text: #ffffff;
+}
+
+/* Theme 2: Windows 95 Standard */
+body.theme-win95 {
+    --win-face: #c0c0c0;
+    --win-light: #dfdfdf;
+    --win-hi: #ffffff;
+    --win-dark: #808080;
+    --win-shadow: #404040;
+    --win-text: #000000;
+    --win-title-a: #000080;
+    --win-title-b: #000080;
+    --win-title-text: #ffffff;
+}
+body.theme-win95 .start-sidebar {
+    background: #808080;
+}
+
+/* Theme 3: Windows 3.1 Program Manager */
+body.theme-win31 {
+    --win-face: #c0c0c0;
+    --win-light: #ffffff;
+    --win-hi: #ffffff;
+    --win-dark: #808080;
+    --win-shadow: #000000;
+    --win-text: #000000;
+    --win-title-a: #0000a8;
+    --win-title-b: #0000a8;
+    --win-title-text: #ffffff;
+}
+body.theme-win31 .os-window {
+    border: 1px solid #000000;
+    box-shadow: inset 0 0 0 2px #c0c0c0, inset 0 0 0 3px #000000;
+    padding: 3px;
+}
+body.theme-win31 .titlebar {
+    height: 19px;
+    justify-content: center;
+    position: relative;
+}
+body.theme-win31 .titlebar-controls {
+    position: absolute;
+    right: 2px;
+}
+
+/* Theme 4: Windows XP Luna */
+body.theme-winxp {
+    --win-face: #ece9d8;
+    --win-light: #ffffff;
+    --win-hi: #ffffff;
+    --win-dark: #aca899;
+    --win-shadow: #716f64;
+    --win-text: #000000;
+    --win-title-a: #0058ee;
+    --win-title-b: #3a93ff;
+    --win-title-text: #ffffff;
+}
+body.theme-winxp .os-window {
+    border: 3px solid #0054e3;
+    border-radius: 7px 7px 2px 2px;
+    background: #ece9d8;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.25);
+    padding: 0;
+}
+body.theme-winxp .titlebar {
+    height: 25px;
+    padding: 2px 5px;
+    border-radius: 4px 4px 0 0;
+    background: linear-gradient(180deg, #698ee9, #7c9ae8);
+}
+body.theme-winxp .os-window.focused .titlebar {
+    background: linear-gradient(180deg, #0997ff 0%, #0053ee 40%, #0050ee 88%, #06f 100%);
+}
+body.theme-winxp .titlebar-controls button {
+    width: 19px;
+    height: 19px;
+    border-radius: 3px;
+}
+body.theme-winxp .titlebar-controls button[data-act='close'] {
+    background: linear-gradient(180deg, #f37662, #d4371d);
+    color: #fff;
+}
+body.theme-winxp #taskbar {
+    background: linear-gradient(180deg, #3168d5 0%, #4993e6 12%, #245edb 50%, #1941a5 100%);
+    border-top: 1px solid #59a0f5;
+    box-shadow: none;
+    color: #ffffff;
+}
+body.theme-winxp .start-btn {
+    background: linear-gradient(180deg, #49b844 0%, #378f34 70%, #246822 100%);
+    color: #ffffff;
+    border-radius: 0 11px 11px 0;
+    box-shadow: inset 1px 1px #7de478, 1px 0 2px rgba(0, 0, 0, 0.35);
+    padding: 0 14px 0 8px;
+}
+body.theme-winxp .taskbar-tab {
+    background: #3c81f3;
+    color: #ffffff;
+    border-radius: 2px;
+    box-shadow: inset 1px 1px #6da3ff, inset -1px -1px #1540a8;
+}
+body.theme-winxp .taskbar-tab.focused {
+    background: #1b4bb8;
+    box-shadow: inset 1px 1px #0f2c75, inset -1px -1px #3c7df5;
+}
+body.theme-winxp .taskbar-tray {
+    background: linear-gradient(180deg, #16a5f0, #0c82da);
+    color: #ffffff;
+    box-shadow: inset 1px 0 #09599c;
+}
+body.theme-winxp .tray-btn {
+    color: #ffffff;
+}
+
+/* Theme 5: KolibriOS Skins */
+body.theme-kolibri .os-window.kolibri-skinned {
+    border: 1px solid var(--win-bouter, #646464);
+    background: var(--win-bframe, #ddd7cf);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
+    padding: 0 3px 3px 3px;
+}
+body.theme-kolibri .os-window.kolibri-skinned .titlebar {
+    height: var(--skin-h, 24px);
+    margin: -1px -4px 0 -4px;
+    background-repeat: repeat-x;
+    background-position: left top;
+    color: var(--win-title-text, #333);
+}
+body.theme-kolibri #taskbar {
+    background: linear-gradient(180deg, #485776 0px, #687796 4px, #687796 24px, #485776 28px);
+    border-top: none;
+    box-shadow: none;
+    color: #ffffff;
+}
+body.theme-kolibri .start-btn {
+    background: #006400;
+    color: #ffffff;
+    box-shadow: inset 1px 1px #229922, inset -1px -1px #003800;
+}
+body.theme-kolibri .taskbar-tab {
+    background: #687796;
+    color: #ffffff;
+}
+body.theme-kolibri .taskbar-tab.focused {
+    background: #7887a6;
+}
+body.theme-kolibri .taskbar-tray {
+    background: #0080ff;
+    color: #ffffff;
+}
+body.theme-kolibri .tray-btn {
+    color: #ffffff;
+}
