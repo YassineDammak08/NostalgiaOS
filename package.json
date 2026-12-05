@@ -1,15 +1,13 @@
 {
-    "name": "yassine_os",
-    "version": "1.0.0",
-    "private": true,
-    "scripts": {
-        "start": "node server.js"
-    },
-    "dependencies": {
-        "body-parser": "^1.20.0",
-        "compression": "^1.7.4",
-        "cors": "^2.8.5",
-        "express": "^4.17.3",
-        "nodemailer": "^6.7.3"
-    }
+  "name": "retro-os-98",
+  "version": "2.0.0",
+  "description": "RetroOS 98 — Classic 1990s Windows & KolibriOS web desktop with BIOS/Logon/MS-DOS shell, C/ASM dev studio, 40+ icons, 3D Pinball Space Cadet & 30 retro games",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "build": "node -e \"const fs=require('fs'),cp=require('child_process');const files=['server.js','app.js',...fs.readdirSync('core').map(f=>'core/'+f),...fs.readdirSync('apps').map(d=>'apps/'+d+'/index.js'),...fs.readdirSync('games').map(d=>'games/'+d+'/index.js')];for(const f of files)cp.execFileSync(process.execPath,['--check',f],{stdio:'inherit'});console.log('Syntax check passed for '+files.length+' JS modules.');\""
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
 }

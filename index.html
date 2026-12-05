@@ -3,71 +3,199 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>YassineOS 98 — Yassine Dammak</title>
-    <link rel="icon" href="/favicon.ico" type="image/x-icon" />
-    <link rel="stylesheet" href="styles.css" />
+    <title>Microsoft Windows 98 / RetroOS — Classic 1990s PC Experience</title>
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+    <link rel="stylesheet" href="/styles/base.css" />
+    <link rel="stylesheet" href="/styles/themes.css" />
+    <link rel="stylesheet" href="/styles/boot-login.css" />
 </head>
-<body>
-    <div id="desktop">
-        <div id="desktop-icons">
-            <button class="desktop-icon" data-app="about">
-                <span class="icon-glyph">💻</span>
-                <span class="icon-label">About Me</span>
-            </button>
-            <button class="desktop-icon" data-app="projects">
-                <span class="icon-glyph">📁</span>
-                <span class="icon-label">Projects</span>
-            </button>
-            <button class="desktop-icon" data-app="resume">
-                <span class="icon-glyph">📄</span>
-                <span class="icon-label">Resume.txt</span>
-            </button>
-            <button class="desktop-icon" data-app="terminal">
-                <span class="icon-glyph">⌨️</span>
-                <span class="icon-label">Terminal</span>
-            </button>
-            <button class="desktop-icon" data-app="contact">
-                <span class="icon-glyph">✉️</span>
-                <span class="icon-label">Contact</span>
-            </button>
-            <button class="desktop-icon" data-app="mines">
-                <span class="icon-glyph">💣</span>
-                <span class="icon-label">Mines.exe</span>
-            </button>
-        </div>
-
-        <div id="windows-layer"></div>
-
-        <div id="start-menu" class="window-bevel hidden">
-            <div class="start-sidebar">
-                <span>Yassine<b>OS</b> 98</span>
+<body class="theme-win98">
+    <!-- Award Modular BIOS POST Screen -->
+    <div id="bios-overlay" class="hidden">
+        <div class="bios-top">
+            <div>
+                <div style="font-weight:bold;color:#ffffff;">Award Modular BIOS v4.51PG</div>
+                <div style="font-size:12px;">PENTIUM II-MMX PCI/ISA SYSTEM — Rev 1998.11</div>
             </div>
-            <div class="start-items">
-                <button class="start-item" data-app="about">💻 About Me</button>
-                <button class="start-item" data-app="projects">📁 Projects</button>
-                <button class="start-item" data-app="resume">📄 Resume.txt</button>
-                <button class="start-item" data-app="terminal">⌨️ Terminal</button>
-                <button class="start-item" data-app="contact">✉️ Contact</button>
-                <button class="start-item" data-app="mines">💣 Minesweeper</button>
-                <div class="start-sep"></div>
-                <a class="start-item" href="https://github.com/YassineDammak08" target="_blank" rel="noreferrer">🌐 GitHub Profile</a>
-            </div>
+            <div class="bios-epa">ENERGY STAR<br />PENTIUM II-MMX</div>
         </div>
-
-        <div id="taskbar" class="taskbar-bevel">
-            <button id="start-btn" class="btn-bevel start-btn">
-                <span class="start-logo">⊞</span>
-                <span>Start</span>
-            </button>
-            <div class="taskbar-divider"></div>
-            <div id="taskbar-apps"></div>
-            <div class="taskbar-tray inset-bevel">
-                <span title="Online">🖧</span>
-                <span id="tray-clock">--:--</span>
+        <pre id="bios-log" class="bios-log"></pre>
+        <div class="bios-footer">
+            <span>Press DEL to enter SETUP, ESC to skip memory test</span>
+            <div style="display:flex;gap:8px;">
+                <button id="bios-setup-btn" class="retro-btn" type="button">CMOS Setup [Del]</button>
+                <button id="bios-skip-btn" class="retro-btn" type="button">Skip POST [Esc]</button>
             </div>
         </div>
     </div>
 
-    <script src="app.js"></script>
+    <!-- Interactive Blue Award BIOS CMOS Setup -->
+    <div id="bios-setup-overlay" class="hidden"></div>
+
+    <!-- Authentic Full-Screen Windows 98 Clouds Boot Splash -->
+    <div id="splash-overlay" class="hidden">
+        <div class="splash-emblem">
+            <img src="/assets/icons/win98/windows.png" width="76" height="76" alt="" style="image-rendering:pixelated;" />
+            <div class="splash-wordmark">Microsoft<sup style="font-size:15px;">®</sup> Windows <span style="color:#000080;">98</span></div>
+            <div class="splash-sub">RetroOS Workstation • Starting Windows 98...</div>
+        </div>
+        <div class="splash-bar"><div class="splash-bar-inner"></div></div>
+    </div>
+
+    <!-- Classic Windows Networking Logon Dialog -->
+    <div id="login-overlay" class="hidden">
+        <div class="os-window focused window-bevel login-dialog">
+            <div class="titlebar">
+                <span class="titlebar-icon"><img src="/assets/icons/win98/keys.png" width="14" height="14" alt="" style="image-rendering:pixelated;" /></span>
+                <span class="titlebar-title">Enter Windows Networking Password</span>
+            </div>
+            <form id="login-form" class="login-body">
+                <img src="/assets/icons/win98/keys.png" width="38" height="38" alt="" style="image-rendering:pixelated;flex-shrink:0;" />
+                <div class="login-fields">
+                    <div style="margin-bottom:4px;">Enter your network password for Microsoft Networking on RetroOS 98.</div>
+                    <div class="login-row">
+                        <label for="login-username">User name:</label>
+                        <select id="login-username" class="retro-select"></select>
+                    </div>
+                    <div class="login-row">
+                        <label for="login-password">Password:</label>
+                        <input id="login-password" type="password" class="retro-input" placeholder="(optional)" autocomplete="off" />
+                    </div>
+                    <div class="login-row">
+                        <label for="login-theme">Desktop OS:</label>
+                        <select id="login-theme" class="retro-select"></select>
+                    </div>
+                    <div class="login-actions">
+                        <button id="login-submit" type="submit" class="retro-btn default-btn" style="min-width:74px;justify-content:center;">OK</button>
+                        <button id="login-shutdown" type="button" class="retro-btn">Shut Down...</button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Shutdown & Power Off Screen -->
+    <div id="shutdown-overlay" class="hidden">
+        <div id="shutdown-msg">Windows is shutting down...</div>
+        <button id="poweron-btn" type="button" class="retro-btn hidden" style="font-weight:bold;padding:8px 18px;">⏻ Power On Computer</button>
+    </div>
+
+    <!-- Full-screen Real MS-DOS Mode -->
+    <div id="dos-mode-overlay" class="hidden"></div>
+
+    <!-- Authentic Blue Screen of Death -->
+    <div id="bsod-overlay" class="hidden"></div>
+
+    <!-- Fullscreen Idle Screen Saver -->
+    <div id="screensaver-overlay" class="hidden"></div>
+
+    <!-- Optional CRT Scanline Phosphor Mask -->
+    <div id="crt-overlay"></div>
+
+    <!-- Modal Win32 Dialog Layer -->
+    <div id="modal-layer" class="hidden"></div>
+
+    <!-- Main Retro Desktop -->
+    <div id="desktop">
+        <div id="desktop-icons"></div>
+        <div id="desktop-marquee" class="hidden"></div>
+        <div id="windows-layer"></div>
+
+        <div id="start-menu" class="window-bevel hidden">
+            <div class="start-sidebar"><span id="start-user-banner">Windows<b>98</b></span></div>
+            <div id="start-items"></div>
+        </div>
+
+        <div id="desktop-context-menu" class="window-bevel hidden"></div>
+        <div id="file-context-menu" class="window-bevel hidden"></div>
+        <div id="taskbar-context-menu" class="window-bevel hidden"></div>
+        <div id="tray-volume-popup" class="window-bevel hidden"></div>
+        <div id="notify-container"></div>
+
+        <div id="taskbar" class="window-bevel">
+            <button id="start-btn" type="button" class="retro-btn start-btn">
+                <img src="/assets/icons/win98/windows.png" width="16" height="16" alt="" style="image-rendering:pixelated;" />
+                <span>Start</span>
+            </button>
+            <div class="taskbar-divider"></div>
+            <div id="quick-launch"></div>
+            <div class="taskbar-divider"></div>
+            <div id="taskbar-apps"></div>
+            <div class="taskbar-tray">
+                <span id="tray-hdd-led" class="tray-led" title="Hard Disk Drive Activity"></span>
+                <button id="tray-sound" type="button" class="tray-btn" title="Volume Control"></button>
+                <button id="tray-pack" type="button" class="tray-btn" title="Switch Windows icon version (Win98 / Win95 / WinXP / KolibriOS)" style="font-weight:bold;">W98</button>
+                <button id="tray-cpu" type="button" class="tray-btn" title="System Monitor — Click for Task Manager">
+                    <span class="tray-cpu-box"><span id="cpu-bar-fill"></span></span>
+                </button>
+                <button id="tray-clock" type="button" class="tray-btn" title="Date / Time">--:--</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Core OS Kernel, VFS, Registry, Window Manager, Desktop -->
+    <script src="/core/registry.js"></script>
+    <script src="/core/vfs.js"></script>
+    <script src="/core/kernel.js"></script>
+    <script src="/core/wm.js"></script>
+    <script src="/core/desktop.js"></script>
+
+    <!-- Dedicated System & Productivity Applications -->
+    <script src="/apps/browser/index.js"></script>
+    <script src="/apps/calc/index.js"></script>
+    <script src="/apps/calendar/index.js"></script>
+    <script src="/apps/control/index.js"></script>
+    <script src="/apps/democenter/index.js"></script>
+    <script src="/apps/devstudio/index.js"></script>
+    <script src="/apps/explorer/index.js"></script>
+    <script src="/apps/find/index.js"></script>
+    <script src="/apps/games_explorer/index.js"></script>
+    <script src="/apps/icongallery/index.js"></script>
+    <script src="/apps/notepad/index.js"></script>
+    <script src="/apps/paint/index.js"></script>
+    <script src="/apps/piano/index.js"></script>
+    <script src="/apps/regedit/index.js"></script>
+    <script src="/apps/run/index.js"></script>
+    <script src="/apps/shutdown_dialog/index.js"></script>
+    <script src="/apps/sysinfo/index.js"></script>
+    <script src="/apps/taskmgr/index.js"></script>
+    <script src="/apps/terminal/index.js"></script>
+    <script src="/apps/viewer/index.js"></script>
+
+    <!-- Dedicated Modular Games (31 Titles) -->
+    <script src="/games/arkanoid/index.js"></script>
+    <script src="/games/checkers/index.js"></script>
+    <script src="/games/chess/index.js"></script>
+    <script src="/games/clicks/index.js"></script>
+    <script src="/games/connect4/index.js"></script>
+    <script src="/games/dino/index.js"></script>
+    <script src="/games/doom/index.js"></script>
+    <script src="/games/flappy/index.js"></script>
+    <script src="/games/floodit/index.js"></script>
+    <script src="/games/freecell/index.js"></script>
+    <script src="/games/g2048/index.js"></script>
+    <script src="/games/gomoku/index.js"></script>
+    <script src="/games/invaders/index.js"></script>
+    <script src="/games/lights/index.js"></script>
+    <script src="/games/lines/index.js"></script>
+    <script src="/games/memory/index.js"></script>
+    <script src="/games/minesweeper/index.js"></script>
+    <script src="/games/pinball/index.js"></script>
+    <script src="/games/pipes/index.js"></script>
+    <script src="/games/pong/index.js"></script>
+    <script src="/games/puzzle15/index.js"></script>
+    <script src="/games/redsquare/index.js"></script>
+    <script src="/games/reversi/index.js"></script>
+    <script src="/games/seawar/index.js"></script>
+    <script src="/games/snake/index.js"></script>
+    <script src="/games/solitaire/index.js"></script>
+    <script src="/games/sudoku/index.js"></script>
+    <script src="/games/tanks/index.js"></script>
+    <script src="/games/tetris/index.js"></script>
+    <script src="/games/wolf3d/index.js"></script>
+    <script src="/games/xonix/index.js"></script>
+
+    <!-- Thin OS Bootstrap -->
+    <script src="/app.js"></script>
 </body>
 </html>
