@@ -1,0 +1,1622 @@
+[
+  {
+    "id": "shkvorka",
+    "name": "Shkvorka (Default)",
+    "author": "Leency",
+    "height": 24,
+    "margins": {
+      "left": 6,
+      "top": 5,
+      "right": 65,
+      "bottom": 3
+    },
+    "colorsActive": {
+      "binner": "#ddd7cf",
+      "bouter": "#646464",
+      "bframe": "#ddd7cf"
+    },
+    "colorsInactive": {
+      "binner": "#ddd7cf",
+      "bouter": "#646464",
+      "bframe": "#ddd7cf"
+    },
+    "buttons": {
+      "close": {
+        "left": -31,
+        "top": 1,
+        "width": 27,
+        "height": 18
+      },
+      "minimize": {
+        "left": -58,
+        "top": 1,
+        "width": 27,
+        "height": 18
+      }
+    },
+    "bitmaps": {
+      "left_active": {
+        "url": "/assets/skins/shkvorka/left_active.png",
+        "w": 1,
+        "h": 24
+      },
+      "left_inactive": {
+        "url": "/assets/skins/shkvorka/left_inactive.png",
+        "w": 1,
+        "h": 24
+      },
+      "base_active": {
+        "url": "/assets/skins/shkvorka/base_active.png",
+        "w": 1,
+        "h": 24
+      },
+      "base_inactive": {
+        "url": "/assets/skins/shkvorka/base_inactive.png",
+        "w": 1,
+        "h": 24
+      },
+      "oper_active": {
+        "url": "/assets/skins/shkvorka/oper_active.png",
+        "w": 60,
+        "h": 24
+      },
+      "oper_inactive": {
+        "url": "/assets/skins/shkvorka/oper_inactive.png",
+        "w": 60,
+        "h": 24
+      }
+    },
+    "dtp": {
+      "frame": "#586786",
+      "grab": "#fefefe",
+      "workDark": "#c5bdb9",
+      "workLight": "#f2efec",
+      "windowTitle": "#333333",
+      "work": "#ddd7cf",
+      "workButton": "#7887a6",
+      "workButtonText": "#fefefe",
+      "workText": "#000000",
+      "workGraph": "#7e7e7e"
+    },
+    "isDark": false
+  },
+  {
+    "id": "obsidian",
+    "name": "ObsidianOS",
+    "author": "Leency",
+    "height": 24,
+    "margins": {
+      "left": 7,
+      "top": 5,
+      "right": 43,
+      "bottom": 3
+    },
+    "colorsActive": {
+      "binner": "#202020",
+      "bouter": "#000000",
+      "bframe": "#555555"
+    },
+    "colorsInactive": {
+      "binner": "#202020",
+      "bouter": "#000000",
+      "bframe": "#555555"
+    },
+    "buttons": {
+      "close": {
+        "left": -31,
+        "top": 1,
+        "width": 27,
+        "height": 18
+      },
+      "minimize": {
+        "left": -58,
+        "top": 1,
+        "width": 27,
+        "height": 18
+      }
+    },
+    "bitmaps": {
+      "left_active": {
+        "url": "/assets/skins/obsidian/left_active.png",
+        "w": 2,
+        "h": 24
+      },
+      "left_inactive": {
+        "url": "/assets/skins/obsidian/left_inactive.png",
+        "w": 2,
+        "h": 24
+      },
+      "base_active": {
+        "url": "/assets/skins/obsidian/base_active.png",
+        "w": 1,
+        "h": 24
+      },
+      "base_inactive": {
+        "url": "/assets/skins/obsidian/base_inactive.png",
+        "w": 1,
+        "h": 24
+      },
+      "oper_active": {
+        "url": "/assets/skins/obsidian/oper_active.png",
+        "w": 60,
+        "h": 24
+      },
+      "oper_inactive": {
+        "url": "/assets/skins/obsidian/oper_inactive.png",
+        "w": 60,
+        "h": 24
+      }
+    },
+    "dtp": {
+      "frame": "#586786",
+      "grab": "#fefefe",
+      "workDark": "#aea6a6",
+      "workLight": "#fbfbfb",
+      "windowTitle": "#bbbbbb",
+      "work": "#c0c0c0",
+      "workButton": "#0092d8",
+      "workButtonText": "#fefefe",
+      "workText": "#000000",
+      "workGraph": "#7e7e7e"
+    },
+    "isDark": false
+  },
+  {
+    "id": "hydrogen",
+    "name": "HydrogenOS",
+    "author": "Leency",
+    "height": 23,
+    "margins": {
+      "left": 6,
+      "top": 5,
+      "right": 58,
+      "bottom": 3
+    },
+    "colorsActive": {
+      "binner": "#293455",
+      "bouter": "#000000",
+      "bframe": "#293455"
+    },
+    "colorsInactive": {
+      "binner": "#293455",
+      "bouter": "#000000",
+      "bframe": "#293455"
+    },
+    "buttons": {
+      "close": {
+        "left": -21,
+        "top": 4,
+        "width": 16,
+        "height": 16
+      },
+      "minimize": {
+        "left": -40,
+        "top": 4,
+        "width": 16,
+        "height": 16
+      }
+    },
+    "bitmaps": {
+      "left_active": {
+        "url": "/assets/skins/hydrogen/left_active.png",
+        "w": 1,
+        "h": 23
+      },
+      "left_inactive": {
+        "url": "/assets/skins/hydrogen/left_inactive.png",
+        "w": 1,
+        "h": 23
+      },
+      "base_active": {
+        "url": "/assets/skins/hydrogen/base_active.png",
+        "w": 2,
+        "h": 23
+      },
+      "base_inactive": {
+        "url": "/assets/skins/hydrogen/base_inactive.png",
+        "w": 2,
+        "h": 23
+      },
+      "oper_active": {
+        "url": "/assets/skins/hydrogen/oper_active.png",
+        "w": 40,
+        "h": 23
+      },
+      "oper_inactive": {
+        "url": "/assets/skins/hydrogen/oper_inactive.png",
+        "w": 40,
+        "h": 23
+      }
+    },
+    "dtp": {
+      "frame": "#363535",
+      "grab": "#e7e5e5",
+      "workDark": "#262d43",
+      "workLight": "#39476f",
+      "windowTitle": "#e3e3e3",
+      "work": "#293455",
+      "workButton": "#0030b6",
+      "workButtonText": "#ececec",
+      "workText": "#ffff00",
+      "workGraph": "#5368a5"
+    },
+    "isDark": true
+  },
+  {
+    "id": "workbench",
+    "name": "Workbench",
+    "author": "Leency",
+    "height": 24,
+    "margins": {
+      "left": 7,
+      "top": 5,
+      "right": 43,
+      "bottom": 5
+    },
+    "colorsActive": {
+      "binner": "#083040",
+      "bouter": "#083040",
+      "bframe": "#588090"
+    },
+    "colorsInactive": {
+      "binner": "#34404c",
+      "bouter": "#34404c",
+      "bframe": "#808c98"
+    },
+    "buttons": {
+      "close": {
+        "left": -23,
+        "top": 1,
+        "width": 22,
+        "height": 22
+      },
+      "minimize": {
+        "left": -46,
+        "top": 1,
+        "width": 22,
+        "height": 22
+      }
+    },
+    "bitmaps": {
+      "left_active": {
+        "url": "/assets/skins/workbench/left_active.png",
+        "w": 1,
+        "h": 24
+      },
+      "left_inactive": {
+        "url": "/assets/skins/workbench/left_inactive.png",
+        "w": 1,
+        "h": 24
+      },
+      "base_active": {
+        "url": "/assets/skins/workbench/base_active.png",
+        "w": 1,
+        "h": 24
+      },
+      "base_inactive": {
+        "url": "/assets/skins/workbench/base_inactive.png",
+        "w": 1,
+        "h": 24
+      },
+      "oper_active": {
+        "url": "/assets/skins/workbench/oper_active.png",
+        "w": 47,
+        "h": 24
+      },
+      "oper_inactive": {
+        "url": "/assets/skins/workbench/oper_inactive.png",
+        "w": 47,
+        "h": 24
+      }
+    },
+    "dtp": {
+      "frame": "#586786",
+      "grab": "#fefefe",
+      "workDark": "#78878d",
+      "workLight": "#c7ccce",
+      "windowTitle": "#000000",
+      "work": "#98a4a8",
+      "workButton": "#588090",
+      "workButtonText": "#fefefe",
+      "workText": "#000000",
+      "workGraph": "#383c38"
+    },
+    "isDark": false
+  },
+  {
+    "id": "vaporwave",
+    "name": "Vaporwave",
+    "author": "Leency",
+    "height": 24,
+    "margins": {
+      "left": 6,
+      "top": 5,
+      "right": 65,
+      "bottom": 3
+    },
+    "colorsActive": {
+      "binner": "#e8e0ef",
+      "bouter": "#493673",
+      "bframe": "#e8e0ef"
+    },
+    "colorsInactive": {
+      "binner": "#e8e0ef",
+      "bouter": "#349fc9",
+      "bframe": "#e8e0ef"
+    },
+    "buttons": {
+      "close": {
+        "left": -30,
+        "top": 1,
+        "width": 26,
+        "height": 18
+      },
+      "minimize": {
+        "left": -60,
+        "top": 1,
+        "width": 26,
+        "height": 18
+      }
+    },
+    "bitmaps": {
+      "left_active": {
+        "url": "/assets/skins/vaporwave/left_active.png",
+        "w": 2,
+        "h": 24
+      },
+      "left_inactive": {
+        "url": "/assets/skins/vaporwave/left_inactive.png",
+        "w": 2,
+        "h": 24
+      },
+      "base_active": {
+        "url": "/assets/skins/vaporwave/base_active.png",
+        "w": 1,
+        "h": 24
+      },
+      "base_inactive": {
+        "url": "/assets/skins/vaporwave/base_inactive.png",
+        "w": 2,
+        "h": 24
+      },
+      "oper_active": {
+        "url": "/assets/skins/vaporwave/oper_active.png",
+        "w": 60,
+        "h": 24
+      },
+      "oper_inactive": {
+        "url": "/assets/skins/vaporwave/oper_inactive.png",
+        "w": 60,
+        "h": 24
+      }
+    },
+    "dtp": {
+      "frame": "#586786",
+      "grab": "#fefefe",
+      "workDark": "#ecb2b8",
+      "workLight": "#71e0ef",
+      "windowTitle": "#faf8fc",
+      "work": "#e8e0ef",
+      "workButton": "#9f94bf",
+      "workButtonText": "#ffffff",
+      "workText": "#383838",
+      "workGraph": "#8d56a3"
+    },
+    "isDark": false
+  },
+  {
+    "id": "areasq",
+    "name": "AreaSq",
+    "author": "Leency",
+    "height": 23,
+    "margins": {
+      "left": 9,
+      "top": 4,
+      "right": 37,
+      "bottom": 0
+    },
+    "colorsActive": {
+      "binner": "#e1e1e1",
+      "bouter": "#3e3635",
+      "bframe": "#e1e1e1"
+    },
+    "colorsInactive": {
+      "binner": "#e1e1e1",
+      "bouter": "#3e3635",
+      "bframe": "#e1e1e1"
+    },
+    "buttons": {
+      "close": {
+        "left": -18,
+        "top": 7,
+        "width": 11,
+        "height": 11
+      },
+      "minimize": {
+        "left": -34,
+        "top": 7,
+        "width": 11,
+        "height": 11
+      }
+    },
+    "bitmaps": {
+      "left_active": {
+        "url": "/assets/skins/areasq/left_active.png",
+        "w": 2,
+        "h": 23
+      },
+      "left_inactive": {
+        "url": "/assets/skins/areasq/left_inactive.png",
+        "w": 2,
+        "h": 23
+      },
+      "base_active": {
+        "url": "/assets/skins/areasq/base_active.png",
+        "w": 1,
+        "h": 23
+      },
+      "base_inactive": {
+        "url": "/assets/skins/areasq/base_inactive.png",
+        "w": 1,
+        "h": 23
+      },
+      "oper_active": {
+        "url": "/assets/skins/areasq/oper_active.png",
+        "w": 34,
+        "h": 23
+      },
+      "oper_inactive": {
+        "url": "/assets/skins/areasq/oper_inactive.png",
+        "w": 34,
+        "h": 23
+      }
+    },
+    "dtp": {
+      "frame": "#586786",
+      "grab": "#fefefe",
+      "workDark": "#c6c6c6",
+      "workLight": "#fbfbfb",
+      "windowTitle": "#f3f3f3",
+      "work": "#e4e4e4",
+      "workButton": "#cacac1",
+      "workButtonText": "#2f2f2f",
+      "workText": "#000000",
+      "workGraph": "#808079"
+    },
+    "isDark": false
+  },
+  {
+    "id": "florence",
+    "name": "Florence",
+    "author": "Leency",
+    "height": 24,
+    "margins": {
+      "left": 5,
+      "top": 1,
+      "right": 58,
+      "bottom": 1
+    },
+    "colorsActive": {
+      "binner": "#626262",
+      "bouter": "#131313",
+      "bframe": "#131313"
+    },
+    "colorsInactive": {
+      "binner": "#626262",
+      "bouter": "#131313",
+      "bframe": "#2c2c2c"
+    },
+    "buttons": {
+      "close": {
+        "left": -29,
+        "top": 1,
+        "width": 24,
+        "height": 18
+      },
+      "minimize": {
+        "left": -56,
+        "top": 1,
+        "width": 22,
+        "height": 18
+      }
+    },
+    "bitmaps": {
+      "left_active": {
+        "url": "/assets/skins/florence/left_active.png",
+        "w": 4,
+        "h": 24
+      },
+      "left_inactive": {
+        "url": "/assets/skins/florence/left_inactive.png",
+        "w": 4,
+        "h": 24
+      },
+      "base_active": {
+        "url": "/assets/skins/florence/base_active.png",
+        "w": 20,
+        "h": 24
+      },
+      "base_inactive": {
+        "url": "/assets/skins/florence/base_inactive.png",
+        "w": 20,
+        "h": 24
+      },
+      "oper_active": {
+        "url": "/assets/skins/florence/oper_active.png",
+        "w": 57,
+        "h": 24
+      },
+      "oper_inactive": {
+        "url": "/assets/skins/florence/oper_inactive.png",
+        "w": 57,
+        "h": 24
+      }
+    },
+    "dtp": {
+      "frame": "#aaaaaa",
+      "grab": "#ffffff",
+      "workDark": "#505050",
+      "workLight": "#828282",
+      "windowTitle": "#e3e3e3",
+      "work": "#626262",
+      "workButton": "#4e4e4e",
+      "workButtonText": "#ffc189",
+      "workText": "#f5eeee",
+      "workGraph": "#222222"
+    },
+    "isDark": true
+  },
+  {
+    "id": "oasis",
+    "name": "Oasis",
+    "author": "Leency",
+    "height": 24,
+    "margins": {
+      "left": 6,
+      "top": 5,
+      "right": 65,
+      "bottom": 3
+    },
+    "colorsActive": {
+      "binner": "#ddd7cf",
+      "bouter": "#646464",
+      "bframe": "#ddd7cf"
+    },
+    "colorsInactive": {
+      "binner": "#ddd7cf",
+      "bouter": "#646464",
+      "bframe": "#ddd7cf"
+    },
+    "buttons": {
+      "close": {
+        "left": -24,
+        "top": 3,
+        "width": 19,
+        "height": 19
+      },
+      "minimize": {
+        "left": -45,
+        "top": 3,
+        "width": 19,
+        "height": 19
+      }
+    },
+    "bitmaps": {
+      "left_active": {
+        "url": "/assets/skins/oasis/left_active.png",
+        "w": 1,
+        "h": 24
+      },
+      "left_inactive": {
+        "url": "/assets/skins/oasis/left_inactive.png",
+        "w": 1,
+        "h": 24
+      },
+      "base_active": {
+        "url": "/assets/skins/oasis/base_active.png",
+        "w": 1,
+        "h": 24
+      },
+      "base_inactive": {
+        "url": "/assets/skins/oasis/base_inactive.png",
+        "w": 1,
+        "h": 24
+      },
+      "oper_active": {
+        "url": "/assets/skins/oasis/oper_active.png",
+        "w": 44,
+        "h": 24
+      },
+      "oper_inactive": {
+        "url": "/assets/skins/oasis/oper_inactive.png",
+        "w": 44,
+        "h": 24
+      }
+    },
+    "dtp": {
+      "frame": "#586786",
+      "grab": "#fefefe",
+      "workDark": "#c5bdb9",
+      "workLight": "#ece9e5",
+      "windowTitle": "#333333",
+      "work": "#ddd7cf",
+      "workButton": "#ffd9b5",
+      "workButtonText": "#000000",
+      "workText": "#000000",
+      "workGraph": "#7e7e7e"
+    },
+    "isDark": false
+  },
+  {
+    "id": "octo_flat",
+    "name": "Octo Flat",
+    "author": "Leency",
+    "height": 23,
+    "margins": {
+      "left": 25,
+      "top": 2,
+      "right": 40,
+      "bottom": 0
+    },
+    "colorsActive": {
+      "binner": "#e1e1e1",
+      "bouter": "#204962",
+      "bframe": "#e1e1e1"
+    },
+    "colorsInactive": {
+      "binner": "#e1e1e1",
+      "bouter": "#a1a1a1",
+      "bframe": "#e1e1e1"
+    },
+    "buttons": {
+      "close": {
+        "left": -21,
+        "top": 4,
+        "width": 16,
+        "height": 16
+      },
+      "minimize": {
+        "left": -38,
+        "top": 4,
+        "width": 16,
+        "height": 16
+      }
+    },
+    "bitmaps": {
+      "left_active": {
+        "url": "/assets/skins/octo_flat/left_active.png",
+        "w": 16,
+        "h": 23
+      },
+      "left_inactive": {
+        "url": "/assets/skins/octo_flat/left_inactive.png",
+        "w": 16,
+        "h": 23
+      },
+      "base_active": {
+        "url": "/assets/skins/octo_flat/base_active.png",
+        "w": 1,
+        "h": 23
+      },
+      "base_inactive": {
+        "url": "/assets/skins/octo_flat/base_inactive.png",
+        "w": 1,
+        "h": 23
+      },
+      "oper_active": {
+        "url": "/assets/skins/octo_flat/oper_active.png",
+        "w": 34,
+        "h": 23
+      },
+      "oper_inactive": {
+        "url": "/assets/skins/octo_flat/oper_inactive.png",
+        "w": 34,
+        "h": 23
+      }
+    },
+    "dtp": {
+      "frame": "#d4d4d4",
+      "grab": "#e4e4e4",
+      "workDark": "#c0c0c0",
+      "workLight": "#ffffff",
+      "windowTitle": "#2f2f2f",
+      "work": "#e1e1e1",
+      "workButton": "#d1d1d1",
+      "workButtonText": "#000000",
+      "workText": "#000000",
+      "workGraph": "#677b9c"
+    },
+    "isDark": false
+  },
+  {
+    "id": "yeah",
+    "name": "Yeah",
+    "author": "Leency",
+    "height": 23,
+    "margins": {
+      "left": 7,
+      "top": 6,
+      "right": 40,
+      "bottom": 1
+    },
+    "colorsActive": {
+      "binner": "#e1e1e1",
+      "bouter": "#646464",
+      "bframe": "#e1e1e1"
+    },
+    "colorsInactive": {
+      "binner": "#dcdcdc",
+      "bouter": "#6d6d6d",
+      "bframe": "#dcdcdc"
+    },
+    "buttons": {
+      "close": {
+        "left": -31,
+        "top": 1,
+        "width": 26,
+        "height": 16
+      },
+      "minimize": {
+        "left": -58,
+        "top": 1,
+        "width": 26,
+        "height": 16
+      }
+    },
+    "bitmaps": {
+      "left_active": {
+        "url": "/assets/skins/yeah/left_active.png",
+        "w": 1,
+        "h": 23
+      },
+      "left_inactive": {
+        "url": "/assets/skins/yeah/left_inactive.png",
+        "w": 1,
+        "h": 23
+      },
+      "base_active": {
+        "url": "/assets/skins/yeah/base_active.png",
+        "w": 1,
+        "h": 23
+      },
+      "base_inactive": {
+        "url": "/assets/skins/yeah/base_inactive.png",
+        "w": 1,
+        "h": 23
+      },
+      "oper_active": {
+        "url": "/assets/skins/yeah/oper_active.png",
+        "w": 59,
+        "h": 23
+      },
+      "oper_inactive": {
+        "url": "/assets/skins/yeah/oper_inactive.png",
+        "w": 59,
+        "h": 23
+      }
+    },
+    "dtp": {
+      "frame": "#000000",
+      "grab": "#006393",
+      "workDark": "#b1b1b1",
+      "workLight": "#000000",
+      "windowTitle": "#1a1a1a",
+      "work": "#e8e8e8",
+      "workButton": "#b1b1b1",
+      "workButtonText": "#000000",
+      "workText": "#000000",
+      "workGraph": "#000000"
+    },
+    "isDark": false
+  },
+  {
+    "id": "win10",
+    "name": "Win10",
+    "author": "ConLenov",
+    "height": 22,
+    "margins": {
+      "left": 5,
+      "top": 1,
+      "right": 97,
+      "bottom": 1
+    },
+    "colorsActive": {
+      "binner": "#f3f3f3",
+      "bouter": "#ffffff",
+      "bframe": "#f3f3f3"
+    },
+    "colorsInactive": {
+      "binner": "#f3f3f3",
+      "bouter": "#ffffff",
+      "bframe": "#f3f3f3"
+    },
+    "buttons": {
+      "close": {
+        "left": -47,
+        "top": 0,
+        "width": 45,
+        "height": 21
+      },
+      "minimize": {
+        "left": -92,
+        "top": 0,
+        "width": 45,
+        "height": 21
+      }
+    },
+    "bitmaps": {
+      "left_active": {
+        "url": "/assets/skins/win10/left_active.png",
+        "w": 2,
+        "h": 22
+      },
+      "left_inactive": {
+        "url": "/assets/skins/win10/left_inactive.png",
+        "w": 2,
+        "h": 22
+      },
+      "base_active": {
+        "url": "/assets/skins/win10/base_active.png",
+        "w": 1,
+        "h": 22
+      },
+      "base_inactive": {
+        "url": "/assets/skins/win10/base_inactive.png",
+        "w": 1,
+        "h": 22
+      },
+      "oper_active": {
+        "url": "/assets/skins/win10/oper_active.png",
+        "w": 97,
+        "h": 22
+      },
+      "oper_inactive": {
+        "url": "/assets/skins/win10/oper_inactive.png",
+        "w": 92,
+        "h": 22
+      }
+    },
+    "dtp": {
+      "frame": "#ffffff",
+      "grab": "#ffffff",
+      "workDark": "#498df7",
+      "workLight": "#ffffff",
+      "windowTitle": "#0f0f0f",
+      "work": "#f3f3f3",
+      "workButton": "#f3f3f3",
+      "workButtonText": "#000000",
+      "workText": "#000000",
+      "workGraph": "#b4cce7"
+    },
+    "isDark": false
+  },
+  {
+    "id": "yaru",
+    "name": "Yaru",
+    "author": "ConLenov",
+    "height": 24,
+    "margins": {
+      "left": 6,
+      "top": 1,
+      "right": 43,
+      "bottom": 1
+    },
+    "colorsActive": {
+      "binner": "#f8f8f8",
+      "bouter": "#232323",
+      "bframe": "#f8f8f8"
+    },
+    "colorsInactive": {
+      "binner": "#f8f8f8",
+      "bouter": "#222222",
+      "bframe": "#f8f8f8"
+    },
+    "buttons": {
+      "close": {
+        "left": -22,
+        "top": 5,
+        "width": 14,
+        "height": 14
+      },
+      "minimize": {
+        "left": -49,
+        "top": 5,
+        "width": 14,
+        "height": 14
+      }
+    },
+    "bitmaps": {
+      "left_active": {
+        "url": "/assets/skins/yaru/left_active.png",
+        "w": 5,
+        "h": 24
+      },
+      "left_inactive": {
+        "url": "/assets/skins/yaru/left_inactive.png",
+        "w": 5,
+        "h": 24
+      },
+      "base_active": {
+        "url": "/assets/skins/yaru/base_active.png",
+        "w": 1,
+        "h": 24
+      },
+      "base_inactive": {
+        "url": "/assets/skins/yaru/base_inactive.png",
+        "w": 1,
+        "h": 24
+      },
+      "oper_active": {
+        "url": "/assets/skins/yaru/oper_active.png",
+        "w": 60,
+        "h": 24
+      },
+      "oper_inactive": {
+        "url": "/assets/skins/yaru/oper_inactive.png",
+        "w": 60,
+        "h": 24
+      }
+    },
+    "dtp": {
+      "frame": "#323030",
+      "grab": "#323030",
+      "workDark": "#a5a5a5",
+      "workLight": "#e4e4e4",
+      "windowTitle": "#ffffff",
+      "work": "#f8f8f8",
+      "workButton": "#ffffff",
+      "workButtonText": "#3d3d3d",
+      "workText": "#3d3d3d",
+      "workGraph": "#c7c7c7"
+    },
+    "isDark": false
+  },
+  {
+    "id": "yaru_dark",
+    "name": "Yaru Dark",
+    "author": "ConLenov",
+    "height": 24,
+    "margins": {
+      "left": 6,
+      "top": 1,
+      "right": 43,
+      "bottom": 1
+    },
+    "colorsActive": {
+      "binner": "#2c2c2c",
+      "bouter": "#232323",
+      "bframe": "#2c2c2c"
+    },
+    "colorsInactive": {
+      "binner": "#2c2c2c",
+      "bouter": "#222222",
+      "bframe": "#2c2c2c"
+    },
+    "buttons": {
+      "close": {
+        "left": -22,
+        "top": 5,
+        "width": 14,
+        "height": 14
+      },
+      "minimize": {
+        "left": -49,
+        "top": 5,
+        "width": 14,
+        "height": 14
+      }
+    },
+    "bitmaps": {
+      "left_active": {
+        "url": "/assets/skins/yaru_dark/left_active.png",
+        "w": 5,
+        "h": 24
+      },
+      "left_inactive": {
+        "url": "/assets/skins/yaru_dark/left_inactive.png",
+        "w": 5,
+        "h": 24
+      },
+      "base_active": {
+        "url": "/assets/skins/yaru_dark/base_active.png",
+        "w": 1,
+        "h": 24
+      },
+      "base_inactive": {
+        "url": "/assets/skins/yaru_dark/base_inactive.png",
+        "w": 1,
+        "h": 24
+      },
+      "oper_active": {
+        "url": "/assets/skins/yaru_dark/oper_active.png",
+        "w": 60,
+        "h": 24
+      },
+      "oper_inactive": {
+        "url": "/assets/skins/yaru_dark/oper_inactive.png",
+        "w": 60,
+        "h": 24
+      }
+    },
+    "dtp": {
+      "frame": "#323030",
+      "grab": "#323030",
+      "workDark": "#a5a5a5",
+      "workLight": "#e4e4e4",
+      "windowTitle": "#ffffff",
+      "work": "#2c2c2c",
+      "workButton": "#373737",
+      "workButtonText": "#f7f7f7",
+      "workText": "#f7f7f7",
+      "workGraph": "#181818"
+    },
+    "isDark": true
+  },
+  {
+    "id": "yaru_light",
+    "name": "Yaru Light",
+    "author": "ConLenov",
+    "height": 24,
+    "margins": {
+      "left": 6,
+      "top": 1,
+      "right": 43,
+      "bottom": 1
+    },
+    "colorsActive": {
+      "binner": "#f8f8f8",
+      "bouter": "#919191",
+      "bframe": "#f8f8f8"
+    },
+    "colorsInactive": {
+      "binner": "#f8f8f8",
+      "bouter": "#b8b8b8",
+      "bframe": "#f8f8f8"
+    },
+    "buttons": {
+      "close": {
+        "left": -22,
+        "top": 5,
+        "width": 14,
+        "height": 14
+      },
+      "minimize": {
+        "left": -49,
+        "top": 5,
+        "width": 14,
+        "height": 14
+      }
+    },
+    "bitmaps": {
+      "left_active": {
+        "url": "/assets/skins/yaru_light/left_active.png",
+        "w": 5,
+        "h": 24
+      },
+      "left_inactive": {
+        "url": "/assets/skins/yaru_light/left_inactive.png",
+        "w": 5,
+        "h": 24
+      },
+      "base_active": {
+        "url": "/assets/skins/yaru_light/base_active.png",
+        "w": 1,
+        "h": 24
+      },
+      "base_inactive": {
+        "url": "/assets/skins/yaru_light/base_inactive.png",
+        "w": 1,
+        "h": 24
+      },
+      "oper_active": {
+        "url": "/assets/skins/yaru_light/oper_active.png",
+        "w": 60,
+        "h": 24
+      },
+      "oper_inactive": {
+        "url": "/assets/skins/yaru_light/oper_inactive.png",
+        "w": 60,
+        "h": 24
+      }
+    },
+    "dtp": {
+      "frame": "#323030",
+      "grab": "#323030",
+      "workDark": "#a5a5a5",
+      "workLight": "#e4e4e4",
+      "windowTitle": "#3d3d3d",
+      "work": "#f8f8f8",
+      "workButton": "#ffffff",
+      "workButtonText": "#3d3d3d",
+      "workText": "#3d3d3d",
+      "workGraph": "#c7c7c7"
+    },
+    "isDark": false
+  },
+  {
+    "id": "8metro",
+    "name": "8Metro",
+    "author": "ConLenov",
+    "height": 24,
+    "margins": {
+      "left": 5,
+      "top": 1,
+      "right": 60,
+      "bottom": 1
+    },
+    "colorsActive": {
+      "binner": "#ffffff",
+      "bouter": "#111111",
+      "bframe": "#ffffff"
+    },
+    "colorsInactive": {
+      "binner": "#ffffff",
+      "bouter": "#111111",
+      "bframe": "#ffffff"
+    },
+    "buttons": {
+      "close": {
+        "left": -24,
+        "top": 0,
+        "width": 24,
+        "height": 24
+      },
+      "minimize": {
+        "left": -48,
+        "top": 0,
+        "width": 24,
+        "height": 24
+      }
+    },
+    "bitmaps": {
+      "left_active": {
+        "url": "/assets/skins/8metro/left_active.png",
+        "w": 5,
+        "h": 24
+      },
+      "left_inactive": {
+        "url": "/assets/skins/8metro/left_inactive.png",
+        "w": 5,
+        "h": 24
+      },
+      "base_active": {
+        "url": "/assets/skins/8metro/base_active.png",
+        "w": 8,
+        "h": 24
+      },
+      "base_inactive": {
+        "url": "/assets/skins/8metro/base_inactive.png",
+        "w": 8,
+        "h": 24
+      },
+      "oper_active": {
+        "url": "/assets/skins/8metro/oper_active.png",
+        "w": 55,
+        "h": 24
+      },
+      "oper_inactive": {
+        "url": "/assets/skins/8metro/oper_inactive.png",
+        "w": 55,
+        "h": 24
+      }
+    },
+    "dtp": {
+      "frame": "#000000",
+      "grab": "#000000",
+      "workDark": "#c6c9cb",
+      "workLight": "#ffffff",
+      "windowTitle": "#ffffff",
+      "work": "#ffffff",
+      "workButton": "#cccccc",
+      "workButtonText": "#000000",
+      "workText": "#000000",
+      "workGraph": "#afa9b9"
+    },
+    "isDark": false
+  },
+  {
+    "id": "hotfox",
+    "name": "HotFox",
+    "author": "ConLenov",
+    "height": 22,
+    "margins": {
+      "left": 5,
+      "top": 1,
+      "right": 60,
+      "bottom": 1
+    },
+    "colorsActive": {
+      "binner": "#f0f0f0",
+      "bouter": "#576b7f",
+      "bframe": "#f0f0f0"
+    },
+    "colorsInactive": {
+      "binner": "#f0f0f0",
+      "bouter": "#576b7f",
+      "bframe": "#f0f0f0"
+    },
+    "buttons": {
+      "close": {
+        "left": -16,
+        "top": 6,
+        "width": 10,
+        "height": 10
+      },
+      "minimize": {
+        "left": -32,
+        "top": 6,
+        "width": 10,
+        "height": 10
+      }
+    },
+    "bitmaps": {
+      "left_active": {
+        "url": "/assets/skins/hotfox/left_active.png",
+        "w": 5,
+        "h": 22
+      },
+      "left_inactive": {
+        "url": "/assets/skins/hotfox/left_inactive.png",
+        "w": 5,
+        "h": 22
+      },
+      "base_active": {
+        "url": "/assets/skins/hotfox/base_active.png",
+        "w": 8,
+        "h": 22
+      },
+      "base_inactive": {
+        "url": "/assets/skins/hotfox/base_inactive.png",
+        "w": 8,
+        "h": 22
+      },
+      "oper_active": {
+        "url": "/assets/skins/hotfox/oper_active.png",
+        "w": 46,
+        "h": 22
+      },
+      "oper_inactive": {
+        "url": "/assets/skins/hotfox/oper_inactive.png",
+        "w": 46,
+        "h": 22
+      }
+    },
+    "dtp": {
+      "frame": "#5d7489",
+      "grab": "#5d7489",
+      "workDark": "#dee3ea",
+      "workLight": "#ffffff",
+      "windowTitle": "#ffffff",
+      "work": "#f0f0f0",
+      "workButton": "#5d7489",
+      "workButtonText": "#ffffff",
+      "workText": "#000000",
+      "workGraph": "#d7d7d7"
+    },
+    "isDark": false
+  },
+  {
+    "id": "flowermoon",
+    "name": "FlowerMoon",
+    "author": "ConLenov",
+    "height": 22,
+    "margins": {
+      "left": 5,
+      "top": 1,
+      "right": 60,
+      "bottom": 1
+    },
+    "colorsActive": {
+      "binner": "#e8e6ec",
+      "bouter": "#38373c",
+      "bframe": "#e8e6ec"
+    },
+    "colorsInactive": {
+      "binner": "#e8e6ec",
+      "bouter": "#38373c",
+      "bframe": "#e8e6ec"
+    },
+    "buttons": {
+      "close": {
+        "left": -27,
+        "top": 0,
+        "width": 21,
+        "height": 20
+      },
+      "minimize": {
+        "left": -49,
+        "top": 0,
+        "width": 21,
+        "height": 20
+      }
+    },
+    "bitmaps": {
+      "left_active": {
+        "url": "/assets/skins/flowermoon/left_active.png",
+        "w": 5,
+        "h": 22
+      },
+      "left_inactive": {
+        "url": "/assets/skins/flowermoon/left_inactive.png",
+        "w": 5,
+        "h": 22
+      },
+      "base_active": {
+        "url": "/assets/skins/flowermoon/base_active.png",
+        "w": 8,
+        "h": 22
+      },
+      "base_inactive": {
+        "url": "/assets/skins/flowermoon/base_inactive.png",
+        "w": 8,
+        "h": 22
+      },
+      "oper_active": {
+        "url": "/assets/skins/flowermoon/oper_active.png",
+        "w": 55,
+        "h": 22
+      },
+      "oper_inactive": {
+        "url": "/assets/skins/flowermoon/oper_inactive.png",
+        "w": 55,
+        "h": 22
+      }
+    },
+    "dtp": {
+      "frame": "#29272f",
+      "grab": "#504d59",
+      "workDark": "#c6c9cb",
+      "workLight": "#ffffff",
+      "windowTitle": "#ffffff",
+      "work": "#e8e6ec",
+      "workButton": "#eceaef",
+      "workButtonText": "#000000",
+      "workText": "#000000",
+      "workGraph": "#afa9b9"
+    },
+    "isDark": false
+  },
+  {
+    "id": "zune",
+    "name": "Zune",
+    "author": "Weronika_Saturday",
+    "height": 24,
+    "margins": {
+      "left": 5,
+      "top": 1,
+      "right": 43,
+      "bottom": 1
+    },
+    "colorsActive": {
+      "binner": "#292929",
+      "bouter": "#1b1b1b",
+      "bframe": "#858585"
+    },
+    "colorsInactive": {
+      "binner": "#4c4c4c",
+      "bouter": "#1b1b1b",
+      "bframe": "#555555"
+    },
+    "buttons": {
+      "close": {
+        "left": -23,
+        "top": 4,
+        "width": 18,
+        "height": 18
+      },
+      "minimize": {
+        "left": -42,
+        "top": 4,
+        "width": 18,
+        "height": 18
+      }
+    },
+    "bitmaps": {
+      "left_active": {
+        "url": "/assets/skins/zune/left_active.png",
+        "w": 5,
+        "h": 24
+      },
+      "left_inactive": {
+        "url": "/assets/skins/zune/left_inactive.png",
+        "w": 5,
+        "h": 24
+      },
+      "base_active": {
+        "url": "/assets/skins/zune/base_active.png",
+        "w": 1,
+        "h": 24
+      },
+      "base_inactive": {
+        "url": "/assets/skins/zune/base_inactive.png",
+        "w": 1,
+        "h": 24
+      },
+      "oper_active": {
+        "url": "/assets/skins/zune/oper_active.png",
+        "w": 60,
+        "h": 24
+      },
+      "oper_inactive": {
+        "url": "/assets/skins/zune/oper_inactive.png",
+        "w": 60,
+        "h": 24
+      }
+    },
+    "dtp": {
+      "frame": "#8a8a8a",
+      "grab": "#8a8a8a",
+      "workDark": "#c6c9cb",
+      "workLight": "#ffffff",
+      "windowTitle": "#ffffff",
+      "work": "#e2e2e2",
+      "workButton": "#ff732b",
+      "workButtonText": "#ffffff",
+      "workText": "#000000",
+      "workGraph": "#9d9d9d"
+    },
+    "isDark": false
+  },
+  {
+    "id": "blacky",
+    "name": "Blacky",
+    "author": "maxcodehack",
+    "height": 24,
+    "margins": {
+      "left": 6,
+      "top": 5,
+      "right": 65,
+      "bottom": 3
+    },
+    "colorsActive": {
+      "binner": "#626262",
+      "bouter": "#010812",
+      "bframe": "#1e1e1e"
+    },
+    "colorsInactive": {
+      "binner": "#626262",
+      "bouter": "#010812",
+      "bframe": "#1e1e1e"
+    },
+    "buttons": {
+      "close": {
+        "left": -28,
+        "top": 3,
+        "width": 25,
+        "height": 17
+      },
+      "minimize": {
+        "left": -55,
+        "top": 3,
+        "width": 25,
+        "height": 17
+      }
+    },
+    "bitmaps": {
+      "left_active": {
+        "url": "/assets/skins/blacky/left_active.png",
+        "w": 1,
+        "h": 24
+      },
+      "left_inactive": {
+        "url": "/assets/skins/blacky/left_inactive.png",
+        "w": 1,
+        "h": 24
+      },
+      "base_active": {
+        "url": "/assets/skins/blacky/base_active.png",
+        "w": 1,
+        "h": 24
+      },
+      "base_inactive": {
+        "url": "/assets/skins/blacky/base_inactive.png",
+        "w": 1,
+        "h": 24
+      },
+      "oper_active": {
+        "url": "/assets/skins/blacky/oper_active.png",
+        "w": 60,
+        "h": 24
+      },
+      "oper_inactive": {
+        "url": "/assets/skins/blacky/oper_inactive.png",
+        "w": 60,
+        "h": 24
+      }
+    },
+    "dtp": {
+      "frame": "#aaaaaa",
+      "grab": "#ffffff",
+      "workDark": "#505050",
+      "workLight": "#828282",
+      "windowTitle": "#e3e3e3",
+      "work": "#626262",
+      "workButton": "#4e4e4e",
+      "workButtonText": "#ffffff",
+      "workText": "#f5eeee",
+      "workGraph": "#222222"
+    },
+    "isDark": true
+  },
+  {
+    "id": "night",
+    "name": "Night",
+    "author": "misc",
+    "height": 23,
+    "margins": {
+      "left": 5,
+      "top": 4,
+      "right": 37,
+      "bottom": 0
+    },
+    "colorsActive": {
+      "binner": "#000000",
+      "bouter": "#000000",
+      "bframe": "#2d2d2d"
+    },
+    "colorsInactive": {
+      "binner": "#000000",
+      "bouter": "#000000",
+      "bframe": "#2d2d2d"
+    },
+    "buttons": {
+      "close": {
+        "left": -19,
+        "top": 3,
+        "width": 16,
+        "height": 16
+      },
+      "minimize": {
+        "left": -36,
+        "top": 3,
+        "width": 16,
+        "height": 16
+      }
+    },
+    "bitmaps": {
+      "left_active": {
+        "url": "/assets/skins/night/left_active.png",
+        "w": 5,
+        "h": 23
+      },
+      "left_inactive": {
+        "url": "/assets/skins/night/left_inactive.png",
+        "w": 5,
+        "h": 23
+      },
+      "base_active": {
+        "url": "/assets/skins/night/base_active.png",
+        "w": 8,
+        "h": 23
+      },
+      "base_inactive": {
+        "url": "/assets/skins/night/base_inactive.png",
+        "w": 8,
+        "h": 23
+      },
+      "oper_active": {
+        "url": "/assets/skins/night/oper_active.png",
+        "w": 37,
+        "h": 23
+      },
+      "oper_inactive": {
+        "url": "/assets/skins/night/oper_inactive.png",
+        "w": 37,
+        "h": 23
+      }
+    },
+    "dtp": {
+      "frame": "#9e9e9e",
+      "grab": "#9e9e9e",
+      "workDark": "#9e9e9e",
+      "workLight": "#e6e6e6",
+      "windowTitle": "#f4f4f4",
+      "work": "#bab6b6",
+      "workButton": "#868686",
+      "workButtonText": "#f6f6f6",
+      "workText": "#000808",
+      "workGraph": "#7a7a7a"
+    },
+    "isDark": false
+  }
+]
