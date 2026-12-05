@@ -84,12 +84,12 @@ ECHO Build complete!
     };
 
     const REMOTE_DOCS = {
-        'C:/DEV/EXAMPLE.ASM': '/assets/docs/example.asm',
-        'C:/WINDOWS/WELCOME.HTM': '/assets/docs/welcome.htm',
-        'C:/WINDOWS/DOCS/CREDITS.TXT': '/assets/docs/Credits.txt',
-        'C:/WINDOWS/DOCS/HOT_KEYS.TXT': '/assets/docs/Hot_Keys.txt',
-        'C:/WINDOWS/DOCS/INSTALL.TXT': '/assets/docs/Install.txt',
-        'C:/WINDOWS/DOCS/COPYING.TXT': '/assets/docs/Copying.txt',
+        'C:/DEV/EXAMPLE.ASM': 'assets/docs/example.asm',
+        'C:/WINDOWS/WELCOME.HTM': 'assets/docs/welcome.htm',
+        'C:/WINDOWS/DOCS/CREDITS.TXT': 'assets/docs/Credits.txt',
+        'C:/WINDOWS/DOCS/HOT_KEYS.TXT': 'assets/docs/Hot_Keys.txt',
+        'C:/WINDOWS/DOCS/INSTALL.TXT': 'assets/docs/Install.txt',
+        'C:/WINDOWS/DOCS/COPYING.TXT': 'assets/docs/Copying.txt',
     };
 
     const APP_FILES = {

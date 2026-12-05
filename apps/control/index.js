@@ -13,7 +13,7 @@
             let activeTab = params?.tab === 'themes' ? 'appearance' : params?.tab || 'appearance';
 
             function renderMonitorSvg(wpFile, mode) {
-                const url = `/assets/wallpapers/${encodeURIComponent(wpFile)}`;
+                const url = `assets/wallpapers/${encodeURIComponent(wpFile)}`;
                 const bgSize = mode === 'tile' ? '36px 36px' : mode === 'stretch' ? '100% 100%' : mode === 'center' ? 'auto' : 'cover';
                 const bgRep = mode === 'tile' ? 'repeat' : 'no-repeat';
                 return `

@@ -2,9 +2,9 @@
     const REGISTRY_KEY = 'retro_os_registry_v1';
 
     const ICON_PACKS = {
-        win98: { label: 'Windows 98', base: '/assets/icons/win98' },
-        win95: { label: 'Windows 95', base: '/assets/icons/win95' },
-        winxp: { label: 'Windows XP', base: '/assets/icons/winxp' },
+        win98: { label: 'Windows 98', base: 'assets/icons/win98' },
+        win95: { label: 'Windows 95', base: 'assets/icons/win95' },
+        winxp: { label: 'Windows XP', base: 'assets/icons/winxp' },
         kolibri: { label: 'KolibriOS', base: 'kolibri' },
     };
 
@@ -147,13 +147,13 @@
         const pack = state.iconPack || 'win98';
         if (pack === 'kolibri') return null; // sprite mode
         if (pack === 'winxp') {
-            if (XP_HAS.has(winIconKey)) return `/assets/icons/winxp/${winIconKey}.png`;
-            return `/assets/icons/win98/${winIconKey}.png`;
+            if (XP_HAS.has(winIconKey)) return `assets/icons/winxp/${winIconKey}.png`;
+            return `assets/icons/win98/${winIconKey}.png`;
         }
         if (pack === 'win95' && winIconKey === 'windows') {
-            return `/assets/icons/win98/windows.png`;
+            return `assets/icons/win98/windows.png`;
         }
-        return `/assets/icons/${pack}/${winIconKey}.png`;
+        return `assets/icons/${pack}/${winIconKey}.png`;
     }
 
     function renderIconHtml(winIconKey = 'file', kolibriIdx = 2, size = 32) {
@@ -165,7 +165,7 @@
             return `<span class="kos-icon32" style="background-position:0 -${kolibriIdx * 32}px;"></span>`;
         }
         const url = getIconUrl(winIconKey, kolibriIdx);
-        return `<img class="win-icon-img" src="${url}" width="${size}" height="${size}" alt="" draggable="false" onerror="this.src='/assets/icons/win98/file.png'" />`;
+        return `<img class="win-icon-img" src="${url}" width="${size}" height="${size}" alt="" draggable="false" onerror="this.src='assets/icons/win98/file.png'" />`;
     }
 
     function addRecentDoc(path) {
@@ -174,6 +174,19 @@
         list.unshift(path);
         state.recentDocs = list.slice(0, 8);
         saveState();
+    }
+
+    async function fetchSystemInfo() {
+        const host = window.location.hostname || '';
+        const isStatic = window.location.protocol === 'file:' || host.endsWith('github.io') || host.endsWith('pages.dev') || host.endsWith('netlify.app');
+        if (isStatic) {
+            return { staticHost: true, os: 'NostalgiaOS 98 (Static GitHub Pages)', host: host || 'local' };
+        }
+        try {
+            const res = await fetch('api/system');
+            if (res.ok) return await res.json();
+        } catch {}
+        return { staticHost: true, os: 'NostalgiaOS 98 (Client-Side)', host: host || 'browser' };
     }
 
     window.RetroOS = {
@@ -186,6 +199,7 @@
         getState: () => state,
         saveState,
         addRecentDoc,
+        fetchSystemInfo,
         resetRegistry: () => {
             state = structuredClone(DEFAULT_STATE);
             saveState();

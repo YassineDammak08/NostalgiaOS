@@ -1,6 +1,6 @@
 # NostalgiaOS — Classic 1990s Windows & KolibriOS PC Experience
 
-**NostalgiaOS** is a complete browser-based 1990s retro-computing desktop environment built with vanilla HTML5, CSS, modular plugins, WebAssembly (`DOOM` and `3D Pinball Space Cadet`), and an Express static server running on `http://localhost:3000/`.
+**NostalgiaOS** is a complete browser-based 1990s retro-computing desktop environment built with vanilla HTML5, CSS, modular JavaScript, and WebAssembly (`DOOM` and `3D Pinball Space Cadet`). It runs 100% client-side with **no server required** on GitHub Pages (`https://yassinedammak08.github.io/NostalgiaOS/`) as well as optionally locally on `http://localhost:3000/`.
 
 It recreates the tactile workflow and atmosphere of using an authentic late-1990s Windows PC—from Award BIOS POST & CMOS Setup, Win98 Clouds boot splash, and Networking Logon through Win32 menu bars, common Open/Save As dialogs, hardware feedback, MS-DOS mode, Screen Savers, BSOD recovery, and classic PC games.
 
@@ -34,7 +34,14 @@ It recreates the tactile workflow and atmosphere of using an authentic late-1990
 
 ---
 
-## Quick Start
+## Deployment & Quick Start
+
+### GitHub Pages (Zero Server Required)
+- **Live URL**: [`https://yassinedammak08.github.io/NostalgiaOS/`](https://yassinedammak08.github.io/NostalgiaOS/)
+- Every URL across HTML, CSS, JS, skins, and WASM uses subpath-safe relative paths (`./` and `../`), works without a backend server (`KosVFS` & Registry run in `localStorage`), and deploys automatically on every push to `main` via [`.github/workflows/pages.yml`](.github/workflows/pages.yml).
+- **One-time GitHub setup**: Open **Settings -> Pages -> Build and deployment -> Source** and select **GitHub Actions**.
+
+### Optional Local Development Server
 
 ```bash
 npm install
@@ -42,7 +49,7 @@ npm run build   # Syntax-checks server.js, app.js, core/*, all apps/*/index.js a
 npm start       # Serves NostalgiaOS at http://localhost:3000/
 ```
 
-Open `http://localhost:3000/` in your browser. Press **`Del`** during BIOS POST to enter CMOS Setup or **`Esc`** to jump to Logon.
+Open `https://yassinedammak08.github.io/NostalgiaOS/` (or `http://localhost:3000/` locally). Press **`Del`** during BIOS POST to enter CMOS Setup or **`Esc`** to jump to Logon.
 
 ---
 
@@ -50,7 +57,9 @@ Open `http://localhost:3000/` in your browser. Press **`Del`** during BIOS POST 
 
 ```
 NostalgiaOS/
-├── index.html              # BIOS/Splash/Logon/Shutdown/DOS/BSOD/Screensaver overlays & module manifest
+├── .github/workflows/pages.yml # Automated static build & GitHub Pages deployment
+├── .nojekyll                # Serve static HTML/JS/CSS/WASM directly without Jekyll
+├── index.html               # BIOS/Splash/Logon/Shutdown/DOS/BSOD/Screensaver overlays & module manifest
 ├── app.js                  # Thin OS bootstrap wiring logon/power actions & boot sequence
 ├── server.js               # Express static & /api/system server (WASM MIME headers)
 ├── package.json            # start & build verification scripts

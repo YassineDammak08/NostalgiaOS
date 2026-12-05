@@ -253,11 +253,10 @@ ${opts.fullScreen ? '\nRunning in MS-DOS Real Mode. Type WIN to return to Window
                     break;
 
                 case 'SYSINFO': {
-                    let srv = 'Local Mode';
-                    try {
-                        const r = await fetch('/api/system');
-                        if (r.ok) { const j = await r.json(); srv = `Host Node ${j.node} (${j.platform}, up ${j.uptimeSec}s)`; }
-                    } catch {}
+                    let srv = 'Static Web Host';
+                    const info = await window.RetroOS.fetchSystemInfo();
+                    if (info && !info.staticHost) srv = `Host Node ${info.node} (${info.platform}, up ${info.uptimeSec}s)`;
+                    else if (info?.host) srv = `${info.os} (${info.host})`;
                     writeOut([
                         `OS Name     : ${st.env.OS}`,
                         `Computer    : ${st.env.COMPUTERNAME}`,

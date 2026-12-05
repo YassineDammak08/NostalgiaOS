@@ -99,9 +99,12 @@
                 body.querySelector('#si-cancel').addEventListener('click', () => winCtx.close());
 
                 if (activeTab === 'perf') {
-                    fetch('/api/system').then((r) => r.ok ? r.json() : null).then((j) => {
+                    window.RetroOS.fetchSystemInfo().then((j) => {
                         const el = body.querySelector('#si-host');
-                        if (j && el) el.textContent = `Host Bridge: Node ${j.node} (${j.platform}/${j.arch}), Server Uptime ${j.uptimeSec}s`;
+                        if (!el || !j) return;
+                        el.textContent = j.staticHost
+                            ? `Static Hosting: ${j.os} (${j.host}) — Zero server required`
+                            : `Host Bridge: Node ${j.node} (${j.platform}), Server Uptime ${j.uptimeSec}s`;
                     }).catch(() => {});
                 }
             }

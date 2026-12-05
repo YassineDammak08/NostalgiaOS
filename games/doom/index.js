@@ -70,7 +70,7 @@
                     env: { memory },
                 };
                 try {
-                    const resp = await fetch('/assets/games/doom.wasm');
+                    const resp = await fetch('assets/games/doom.wasm');
                     const bytes = await resp.arrayBuffer();
                     const res = await WebAssembly.instantiate(bytes, imports);
                     if (disposed) return;

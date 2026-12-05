@@ -15,7 +15,7 @@
                     <button class="retro-btn" id="pb-reload" style="margin-left:auto;">Reload Table</button>
                 </div>
                 <div style="flex:1;min-height:0;background:#000;position:relative;">
-                    <iframe id="pb-frame" src="/games/pinball/3DPinballSpaceCadet.htm" style="width:100%;height:100%;border:none;display:block;" title="3D Pinball Space Cadet"></iframe>
+                    <iframe id="pb-frame" src="games/pinball/3DPinballSpaceCadet.htm" style="width:100%;height:100%;border:none;display:block;" title="3D Pinball Space Cadet"></iframe>
                 </div>
                 <div class="app-statusbar">
                     <span>Click Start inside game • Z: Left Flipper • C / /: Right Flipper • Space: Launch Ball • X: Tilt • R: Restart • T: Sound</span>
@@ -26,7 +26,7 @@
                 try { frame.contentWindow?.focus(); } catch {}
             });
             body.querySelector('#pb-reload').addEventListener('click', () => {
-                frame.src = '/games/pinball/3DPinballSpaceCadet.htm';
+                frame.src = 'games/pinball/3DPinballSpaceCadet.htm';
             });
         },
     });

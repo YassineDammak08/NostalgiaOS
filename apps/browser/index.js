@@ -27,7 +27,7 @@
                 stEl.textContent = 'Done';
                 view.innerHTML = `
                     <div style="border-bottom:2px solid #000080;padding-bottom:8px;margin-bottom:12px;display:flex;align-items:center;gap:10px;">
-                        <img src="/assets/icons/kolibri.png" width="36" height="36" alt="" />
+                        <img src="assets/icons/kolibri.png" width="36" height="36" alt="" />
                         <div>
                             <h2 style="margin:0;color:#000080;">NostalgiaOS — Intranet &amp; Help Portal</h2>
                             <div style="font-size:11px;color:#555;">Best viewed at 800×600 • Offline Classic Computing Suite</div>
@@ -73,7 +73,7 @@
                 });
                 doc.querySelectorAll('img').forEach((img) => {
                     if ((img.getAttribute('src') || '').includes('signs.png')) {
-                        img.setAttribute('src', '/assets/icons/signs.png');
+                        img.setAttribute('src', 'assets/icons/signs.png');
                         img.style.cssText = 'display:block;max-width:100%;height:auto;border:1px solid #888;margin-top:10px;';
                     }
                 });

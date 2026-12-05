@@ -22,7 +22,7 @@
                     <button class="retro-btn" id="vw-set">Set Wallpaper</button>
                 </div>
                 <div style="flex:1;background:#111;display:flex;align-items:center;justify-content:center;padding:8px;overflow:hidden;">
-                    <img id="vw-img" src="/assets/wallpapers/${encodeURIComponent(sel.file)}" alt="" style="max-width:100%;max-height:100%;object-fit:contain;" />
+                    <img id="vw-img" src="assets/wallpapers/${encodeURIComponent(sel.file)}" alt="" style="max-width:100%;max-height:100%;object-fit:contain;" />
                 </div>
                 <div style="display:flex;gap:6px;overflow-x:auto;padding:6px;background:var(--win-face);border-top:1px solid #808080;" id="vw-thumbs"></div>
             `;
@@ -32,11 +32,11 @@
                 b.className = 'retro-btn';
                 b.style.flexDirection = 'column';
                 b.style.padding = '3px';
-                b.innerHTML = `<img src="/assets/wallpapers/${encodeURIComponent(w.file)}" width="58" height="34" style="object-fit:cover;" alt=""/><span style="font-size:10px;">${w.label}</span>`;
+                b.innerHTML = `<img src="assets/wallpapers/${encodeURIComponent(w.file)}" width="58" height="34" style="object-fit:cover;" alt=""/><span style="font-size:10px;">${w.label}</span>`;
                 b.addEventListener('click', () => {
                     sel = w; mode = w.mode;
                     lbl.textContent = `${w.label} (${w.author})`;
-                    img.src = `/assets/wallpapers/${encodeURIComponent(w.file)}`;
+                    img.src = `assets/wallpapers/${encodeURIComponent(w.file)}`;
                     modeEl.value = mode;
                 });
                 thumbs.appendChild(b);

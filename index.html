@@ -4,10 +4,10 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>NostalgiaOS — Microsoft Windows 98 / Classic 1990s PC Experience</title>
-    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
-    <link rel="stylesheet" href="/styles/base.css" />
-    <link rel="stylesheet" href="/styles/themes.css" />
-    <link rel="stylesheet" href="/styles/boot-login.css" />
+    <link rel="icon" type="image/x-icon" href="favicon.ico" />
+    <link rel="stylesheet" href="styles/base.css" />
+    <link rel="stylesheet" href="styles/themes.css" />
+    <link rel="stylesheet" href="styles/boot-login.css" />
 </head>
 <body class="theme-win98">
     <!-- Award Modular BIOS POST Screen -->
@@ -35,7 +35,7 @@
     <!-- Authentic Full-Screen Windows 98 Clouds Boot Splash -->
     <div id="splash-overlay" class="hidden">
         <div class="splash-emblem">
-            <img src="/assets/icons/win98/windows.png" width="76" height="76" alt="" style="image-rendering:pixelated;" />
+            <img src="assets/icons/win98/windows.png" width="76" height="76" alt="" style="image-rendering:pixelated;" />
             <div class="splash-wordmark">Microsoft<sup style="font-size:15px;">®</sup> Windows <span style="color:#000080;">98</span></div>
             <div class="splash-sub">NostalgiaOS Workstation • Starting Windows 98...</div>
         </div>
@@ -46,11 +46,11 @@
     <div id="login-overlay" class="hidden">
         <div class="os-window focused window-bevel login-dialog">
             <div class="titlebar">
-                <span class="titlebar-icon"><img src="/assets/icons/win98/keys.png" width="14" height="14" alt="" style="image-rendering:pixelated;" /></span>
+                <span class="titlebar-icon"><img src="assets/icons/win98/keys.png" width="14" height="14" alt="" style="image-rendering:pixelated;" /></span>
                 <span class="titlebar-title">Enter Windows Networking Password</span>
             </div>
             <form id="login-form" class="login-body">
-                <img src="/assets/icons/win98/keys.png" width="38" height="38" alt="" style="image-rendering:pixelated;flex-shrink:0;" />
+                <img src="assets/icons/win98/keys.png" width="38" height="38" alt="" style="image-rendering:pixelated;flex-shrink:0;" />
                 <div class="login-fields">
                     <div style="margin-bottom:4px;">Enter your network password for Microsoft Networking on NostalgiaOS.</div>
                     <div class="login-row">
@@ -114,7 +114,7 @@
 
         <div id="taskbar" class="window-bevel">
             <button id="start-btn" type="button" class="retro-btn start-btn">
-                <img src="/assets/icons/win98/windows.png" width="16" height="16" alt="" style="image-rendering:pixelated;" />
+                <img src="assets/icons/win98/windows.png" width="16" height="16" alt="" style="image-rendering:pixelated;" />
                 <span>Start</span>
             </button>
             <div class="taskbar-divider"></div>
@@ -134,68 +134,68 @@
     </div>
 
     <!-- Core OS Kernel, VFS, Registry, Window Manager, Desktop -->
-    <script src="/core/registry.js"></script>
-    <script src="/core/vfs.js"></script>
-    <script src="/core/kernel.js"></script>
-    <script src="/core/wm.js"></script>
-    <script src="/core/desktop.js"></script>
+    <script src="core/registry.js"></script>
+    <script src="core/vfs.js"></script>
+    <script src="core/kernel.js"></script>
+    <script src="core/wm.js"></script>
+    <script src="core/desktop.js"></script>
 
     <!-- Dedicated System & Productivity Applications -->
-    <script src="/apps/browser/index.js"></script>
-    <script src="/apps/calc/index.js"></script>
-    <script src="/apps/calendar/index.js"></script>
-    <script src="/apps/control/index.js"></script>
-    <script src="/apps/democenter/index.js"></script>
-    <script src="/apps/devstudio/index.js"></script>
-    <script src="/apps/explorer/index.js"></script>
-    <script src="/apps/find/index.js"></script>
-    <script src="/apps/games_explorer/index.js"></script>
-    <script src="/apps/icongallery/index.js"></script>
-    <script src="/apps/notepad/index.js"></script>
-    <script src="/apps/paint/index.js"></script>
-    <script src="/apps/piano/index.js"></script>
-    <script src="/apps/regedit/index.js"></script>
-    <script src="/apps/run/index.js"></script>
-    <script src="/apps/shutdown_dialog/index.js"></script>
-    <script src="/apps/sysinfo/index.js"></script>
-    <script src="/apps/taskmgr/index.js"></script>
-    <script src="/apps/terminal/index.js"></script>
-    <script src="/apps/viewer/index.js"></script>
+    <script src="apps/browser/index.js"></script>
+    <script src="apps/calc/index.js"></script>
+    <script src="apps/calendar/index.js"></script>
+    <script src="apps/control/index.js"></script>
+    <script src="apps/democenter/index.js"></script>
+    <script src="apps/devstudio/index.js"></script>
+    <script src="apps/explorer/index.js"></script>
+    <script src="apps/find/index.js"></script>
+    <script src="apps/games_explorer/index.js"></script>
+    <script src="apps/icongallery/index.js"></script>
+    <script src="apps/notepad/index.js"></script>
+    <script src="apps/paint/index.js"></script>
+    <script src="apps/piano/index.js"></script>
+    <script src="apps/regedit/index.js"></script>
+    <script src="apps/run/index.js"></script>
+    <script src="apps/shutdown_dialog/index.js"></script>
+    <script src="apps/sysinfo/index.js"></script>
+    <script src="apps/taskmgr/index.js"></script>
+    <script src="apps/terminal/index.js"></script>
+    <script src="apps/viewer/index.js"></script>
 
     <!-- Dedicated Modular Games (31 Titles) -->
-    <script src="/games/arkanoid/index.js"></script>
-    <script src="/games/checkers/index.js"></script>
-    <script src="/games/chess/index.js"></script>
-    <script src="/games/clicks/index.js"></script>
-    <script src="/games/connect4/index.js"></script>
-    <script src="/games/dino/index.js"></script>
-    <script src="/games/doom/index.js"></script>
-    <script src="/games/flappy/index.js"></script>
-    <script src="/games/floodit/index.js"></script>
-    <script src="/games/freecell/index.js"></script>
-    <script src="/games/g2048/index.js"></script>
-    <script src="/games/gomoku/index.js"></script>
-    <script src="/games/invaders/index.js"></script>
-    <script src="/games/lights/index.js"></script>
-    <script src="/games/lines/index.js"></script>
-    <script src="/games/memory/index.js"></script>
-    <script src="/games/minesweeper/index.js"></script>
-    <script src="/games/pinball/index.js"></script>
-    <script src="/games/pipes/index.js"></script>
-    <script src="/games/pong/index.js"></script>
-    <script src="/games/puzzle15/index.js"></script>
-    <script src="/games/redsquare/index.js"></script>
-    <script src="/games/reversi/index.js"></script>
-    <script src="/games/seawar/index.js"></script>
-    <script src="/games/snake/index.js"></script>
-    <script src="/games/solitaire/index.js"></script>
-    <script src="/games/sudoku/index.js"></script>
-    <script src="/games/tanks/index.js"></script>
-    <script src="/games/tetris/index.js"></script>
-    <script src="/games/wolf3d/index.js"></script>
-    <script src="/games/xonix/index.js"></script>
+    <script src="games/arkanoid/index.js"></script>
+    <script src="games/checkers/index.js"></script>
+    <script src="games/chess/index.js"></script>
+    <script src="games/clicks/index.js"></script>
+    <script src="games/connect4/index.js"></script>
+    <script src="games/dino/index.js"></script>
+    <script src="games/doom/index.js"></script>
+    <script src="games/flappy/index.js"></script>
+    <script src="games/floodit/index.js"></script>
+    <script src="games/freecell/index.js"></script>
+    <script src="games/g2048/index.js"></script>
+    <script src="games/gomoku/index.js"></script>
+    <script src="games/invaders/index.js"></script>
+    <script src="games/lights/index.js"></script>
+    <script src="games/lines/index.js"></script>
+    <script src="games/memory/index.js"></script>
+    <script src="games/minesweeper/index.js"></script>
+    <script src="games/pinball/index.js"></script>
+    <script src="games/pipes/index.js"></script>
+    <script src="games/pong/index.js"></script>
+    <script src="games/puzzle15/index.js"></script>
+    <script src="games/redsquare/index.js"></script>
+    <script src="games/reversi/index.js"></script>
+    <script src="games/seawar/index.js"></script>
+    <script src="games/snake/index.js"></script>
+    <script src="games/solitaire/index.js"></script>
+    <script src="games/sudoku/index.js"></script>
+    <script src="games/tanks/index.js"></script>
+    <script src="games/tetris/index.js"></script>
+    <script src="games/wolf3d/index.js"></script>
+    <script src="games/xonix/index.js"></script>
 
     <!-- Thin OS Bootstrap -->
-    <script src="/app.js"></script>
+    <script src="app.js"></script>
 </body>
 </html>

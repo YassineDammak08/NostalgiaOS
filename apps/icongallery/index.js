@@ -29,7 +29,7 @@
                         ${ICON_KEYS.map((k) => {
                             const url = viewPack === 'winxp' && !['my_computer','network','pinball','minesweeper','freecell','games','users','control_panel','themes','ie','viewer','music','folder'].includes(k)
                                 ? null
-                                : `/assets/icons/${viewPack}/${k}.png`;
+                                : `assets/icons/${viewPack}/${k}.png`;
                             if (!url) return '';
                             return `
                                 <div class="icon-tile" style="background:#008080;color:#fff;" title="Click to inspect ${k}">

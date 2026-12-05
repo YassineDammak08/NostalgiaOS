@@ -62,7 +62,7 @@
 
         const tb = el.querySelector('.titlebar');
         const bbm = skin.bitmaps[`base_${suffix}`];
-        if (bbm) tb.style.backgroundImage = `url('${bbm.url}')`;
+        if (bbm) tb.style.backgroundImage = `url('${String(bbm.url).replace(/^\//, '')}')`;
     }
 
     function applyWallpaper(file, mode) {
@@ -71,7 +71,7 @@
         st.wallpaperMode = mode || 'cover';
         window.RetroOS.saveState();
         desktop.className = `wp-${st.wallpaperMode}`;
-        desktop.style.backgroundImage = `url('/assets/wallpapers/${encodeURIComponent(file)}')`;
+        desktop.style.backgroundImage = `url('assets/wallpapers/${encodeURIComponent(file)}')`;
     }
 
     function applyIconPack(packId) {
@@ -250,7 +250,7 @@
             width: 390,
             html: `
                 <div style="display:flex;gap:14px;align-items:flex-start;margin-bottom:10px;">
-                    <img src="/assets/icons/win98/windows.png" width="40" height="40" alt="" style="image-rendering:pixelated;" />
+                    <img src="assets/icons/win98/windows.png" width="40" height="40" alt="" style="image-rendering:pixelated;" />
                     <div>
                         <div style="font-weight:bold;font-size:13px;">${appName}</div>
                         <div style="margin-top:2px;">Microsoft(R) Windows 98 / NostalgiaOS Workstation</div>
@@ -1024,7 +1024,7 @@
 
     async function init() {
         try {
-            const res = await fetch('/assets/skins/skins.json');
+            const res = await fetch('assets/skins/skins.json');
             if (res.ok) {
                 const loaded = await res.json();
                 if (Array.isArray(loaded) && loaded.length) {

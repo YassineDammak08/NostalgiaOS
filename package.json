@@ -8,6 +8,8 @@
     "build": "node -e \"const fs=require('fs'),cp=require('child_process');const files=['server.js','app.js',...fs.readdirSync('core').map(f=>'core/'+f),...fs.readdirSync('apps').map(d=>'apps/'+d+'/index.js'),...fs.readdirSync('games').map(d=>'games/'+d+'/index.js')];for(const f of files)cp.execFileSync(process.execPath,['--check',f],{stdio:'inherit'});console.log('Syntax check passed for '+files.length+' JS modules.');\""
   },
   "dependencies": {
+    "compression": "^1.8.2",
+    "cors": "^2.8.6",
     "express": "^4.21.2"
   }
 }

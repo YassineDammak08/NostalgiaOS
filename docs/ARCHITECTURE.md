@@ -63,8 +63,11 @@ Manages Win32 windows, menus, dialogs, taskbar, and Start Menu:
 
 ---
 
-## 3. Express Static Server (`server.js`)
+## 3. Static GitHub Pages Hosting & Optional Local Server
 
-- Listens on `process.env.PORT || process.env.INNER_OS_PORT || 3000`.
-- Serves `.wasm` with explicit `Content-Type: application/wasm` (`doom.wasm` and Space Cadet Pinball WASM).
-- Exposes `GET /api/system` for `SYSINFO` and the `System Properties -> Performance` host bridge readout.
+- **Static Mode (GitHub Pages — No Server Required)**:
+  - All URLs across [index.html](../index.html), CSS (`../assets/...`), JS (`assets/...`), `skins.json` bitmap normalization, and WASM (`assets/games/doom.wasm`, `games/pinball/3DPinballSpaceCadet.htm`) are subpath-safe relative paths so NostalgiaOS works cleanly under `https://yassinedammak08.github.io/NostalgiaOS/`.
+  - `window.RetroOS.fetchSystemInfo()` detects static hosts (`*.github.io`, `file:`, etc.) without making `/api/system` requests, keeping browser DevTools free of 404 errors.
+  - [`.github/workflows/pages.yml`](../.github/workflows/pages.yml) + [`.nojekyll`](../.nojekyll) automate verification (`npm run build`) and deployment on push to `main`.
+- **Optional Local Express Server (`server.js`)**:
+  - Listens on `process.env.PORT || process.env.INNER_OS_PORT || 3000`, sets `Content-Type: application/wasm` for `.wasm`, and exposes `GET /api/system` for `SYSINFO` and `System Properties`.
