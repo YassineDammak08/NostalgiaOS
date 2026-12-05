@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>YassineOS 98 — Yassine Dammak</title>
+    <link rel="icon" href="/favicon.ico" type="image/x-icon" />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <div id="desktop">
+        <div id="desktop-icons">
+            <button class="desktop-icon" data-app="about">
+                <span class="icon-glyph">💻</span>
+                <span class="icon-label">About Me</span>
+            </button>
+            <button class="desktop-icon" data-app="projects">
+                <span class="icon-glyph">📁</span>
+                <span class="icon-label">Projects</span>
+            </button>
+            <button class="desktop-icon" data-app="resume">
+                <span class="icon-glyph">📄</span>
+                <span class="icon-label">Resume.txt</span>
+            </button>
+            <button class="desktop-icon" data-app="terminal">
+                <span class="icon-glyph">⌨️</span>
+                <span class="icon-label">Terminal</span>
+            </button>
+            <button class="desktop-icon" data-app="contact">
+                <span class="icon-glyph">✉️</span>
+                <span class="icon-label">Contact</span>
+            </button>
+            <button class="desktop-icon" data-app="mines">
+                <span class="icon-glyph">💣</span>
+                <span class="icon-label">Mines.exe</span>
+            </button>
+        </div>
+
+        <div id="windows-layer"></div>
+
+        <div id="start-menu" class="window-bevel hidden">
+            <div class="start-sidebar">
+                <span>Yassine<b>OS</b> 98</span>
+            </div>
+            <div class="start-items">
+                <button class="start-item" data-app="about">💻 About Me</button>
+                <button class="start-item" data-app="projects">📁 Projects</button>
+                <button class="start-item" data-app="resume">📄 Resume.txt</button>
+                <button class="start-item" data-app="terminal">⌨️ Terminal</button>
+                <button class="start-item" data-app="contact">✉️ Contact</button>
+                <button class="start-item" data-app="mines">💣 Minesweeper</button>
+                <div class="start-sep"></div>
+                <a class="start-item" href="https://github.com/YassineDammak08" target="_blank" rel="noreferrer">🌐 GitHub Profile</a>
+            </div>
+        </div>
+
+        <div id="taskbar" class="taskbar-bevel">
+            <button id="start-btn" class="btn-bevel start-btn">
+                <span class="start-logo">⊞</span>
+                <span>Start</span>
+            </button>
+            <div class="taskbar-divider"></div>
+            <div id="taskbar-apps"></div>
+            <div class="taskbar-tray inset-bevel">
+                <span title="Online">🖧</span>
+                <span id="tray-clock">--:--</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

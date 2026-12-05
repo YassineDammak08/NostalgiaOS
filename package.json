@@ -1,0 +1,15 @@
+{
+    "name": "yassine_os",
+    "version": "1.0.0",
+    "private": true,
+    "scripts": {
+        "start": "node server.js"
+    },
+    "dependencies": {
+        "body-parser": "^1.20.0",
+        "compression": "^1.7.4",
+        "cors": "^2.8.5",
+        "express": "^4.17.3",
+        "nodemailer": "^6.7.3"
+    }
+}
