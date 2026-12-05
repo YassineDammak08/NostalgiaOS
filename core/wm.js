@@ -253,7 +253,7 @@
                     <img src="/assets/icons/win98/windows.png" width="40" height="40" alt="" style="image-rendering:pixelated;" />
                     <div>
                         <div style="font-weight:bold;font-size:13px;">${appName}</div>
-                        <div style="margin-top:2px;">Microsoft(R) Windows 98 / RetroOS Workstation</div>
+                        <div style="margin-top:2px;">Microsoft(R) Windows 98 / NostalgiaOS Workstation</div>
                         <div style="margin-top:2px;color:#444;">${detail}</div>
                     </div>
                 </div>

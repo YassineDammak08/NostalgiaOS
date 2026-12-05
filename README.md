@@ -1,6 +1,6 @@
-# RetroOS 98 — Classic 1990s Windows & KolibriOS PC Experience
+# NostalgiaOS — Classic 1990s Windows & KolibriOS PC Experience
 
-**RetroOS 98** is a complete browser-based 1990s retro-computing desktop environment built with vanilla HTML5, CSS, modular plugins, WebAssembly (`DOOM` and `3D Pinball Space Cadet`), and an Express static server running on `http://localhost:3000/`.
+**NostalgiaOS** is a complete browser-based 1990s retro-computing desktop environment built with vanilla HTML5, CSS, modular plugins, WebAssembly (`DOOM` and `3D Pinball Space Cadet`), and an Express static server running on `http://localhost:3000/`.
 
 It recreates the tactile workflow and atmosphere of using an authentic late-1990s Windows PC—from Award BIOS POST & CMOS Setup, Win98 Clouds boot splash, and Networking Logon through Win32 menu bars, common Open/Save As dialogs, hardware feedback, MS-DOS mode, Screen Savers, BSOD recovery, and classic PC games.
 
@@ -11,6 +11,7 @@ It recreates the tactile workflow and atmosphere of using an authentic late-1990
 - **Authentic Power-On, CMOS Setup, Logon, BSOD & Real MS-DOS Mode**
   - **Award Modular BIOS v4.51PG** POST sequence with incremental 64MB memory count (`65536K OK`), IDE/CD-ROM/Sound Blaster 16 detection, POST beep, **`Del` -> Interactive Blue CMOS Setup Utility**, and **`Esc` -> Skip POST**.
   - **Windows 98 Clouds Boot Splash** & **Enter Windows Networking Password** logon dialog (`Developer`, `Administrator`, `Guest` profiles and live OS theme chooser).
+  - Repository: [`https://github.com/YassineDammak08/NostalgiaOS`](https://github.com/YassineDammak08/NostalgiaOS)
   - **Shut Down Windows Dialog** (`Start -> Shut Down...`) supporting:
     - *Shut down* (`"It's now safe to turn off your computer"` + Power On button)
     - *Restart* (full BIOS POST -> Splash -> Logon reboot cycle)
@@ -38,7 +39,7 @@ It recreates the tactile workflow and atmosphere of using an authentic late-1990
 ```bash
 npm install
 npm run build   # Syntax-checks server.js, app.js, core/*, all apps/*/index.js and games/*/index.js
-npm start       # Serves RetroOS 98 at http://localhost:3000/
+npm start       # Serves NostalgiaOS at http://localhost:3000/
 ```
 
 Open `http://localhost:3000/` in your browser. Press **`Del`** during BIOS POST to enter CMOS Setup or **`Esc`** to jump to Logon.
@@ -48,7 +49,7 @@ Open `http://localhost:3000/` in your browser. Press **`Del`** during BIOS POST 
 ## Folder Layout
 
 ```
-yassine_os/
+NostalgiaOS/
 ├── index.html              # BIOS/Splash/Logon/Shutdown/DOS/BSOD/Screensaver overlays & module manifest
 ├── app.js                  # Thin OS bootstrap wiring logon/power actions & boot sequence
 ├── server.js               # Express static & /api/system server (WASM MIME headers)

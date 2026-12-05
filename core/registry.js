@@ -55,7 +55,7 @@
         recentDocs: ['C:/README.TXT', 'C:/DEV/HELLO.C', 'C:/AUTOEXEC.BAT'],
         bios: { quickPost: false, bootOrder: 'C, A, CDROM', soundBlaster: true },
         env: {
-            OS: 'RetroOS 98 (Build 1998)',
+            OS: 'NostalgiaOS 98 (Build 1998)',
             PATH: 'C:\\WINDOWS;C:\\WINDOWS\\COMMAND;C:\\DEV\\BIN;C:\\GAMES',
             PROMPT: '$P$G',
             TEMP: 'C:\\WINDOWS\\TEMP',

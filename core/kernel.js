@@ -301,7 +301,7 @@
 
         window.RetroDesktop?.render();
         window.RetroWM?.refreshShellLabels(currentUser);
-        window.RetroWM?.notify('Welcome to RetroOS 98', `Signed in as ${currentUser}. Double-click icons or open Start.`, 0);
+        window.RetroWM?.notify('Welcome to NostalgiaOS', `Signed in as ${currentUser}. Double-click icons or open Start.`, 0);
 
         if (!window.RetroWM?.getOpenWindows().length) {
             window.RetroWM?.openApp('sysinfo');
@@ -358,7 +358,7 @@
                 mode = 'desktop';
                 lastActivityAt = Date.now();
                 playStartupChime();
-                window.RetroWM?.notify('RetroOS 98', 'Returned from MS-DOS mode.', 0);
+                window.RetroWM?.notify('NostalgiaOS', 'Returned from MS-DOS mode.', 0);
             },
         });
     }
@@ -452,7 +452,7 @@
             ssRafId = requestAnimationFrame(loop);
         } else if (type === 'marquee') {
             let x = canvas.width, y = canvas.height / 2, dy = 2;
-            const msg = `RetroOS 98 — ${window.RetroKernel.getUser()}@PENTIUM-II`;
+            const msg = `NostalgiaOS 98 — ${window.RetroKernel.getUser()}@PENTIUM-II`;
             const loop = () => {
                 if (mode !== 'screensaver') return;
                 ctx.fillStyle = '#000'; ctx.fillRect(0, 0, canvas.width, canvas.height);

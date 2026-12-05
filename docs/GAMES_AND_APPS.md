@@ -1,4 +1,4 @@
-# RetroOS 98 Applications & Games Catalog
+# NostalgiaOS Applications & Games Catalog
 
 Every application lives in `apps/<id>/index.js` (`20` apps) and every game lives in `games/<id>/index.js` (`31` games). All modules register themselves via `window.RetroOS.registerApp(id, config)`.
 

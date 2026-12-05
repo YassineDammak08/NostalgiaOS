@@ -5,7 +5,7 @@
         'C:/AUTOEXEC.BAT': `@ECHO OFF
 PROMPT $P$G
 SET PATH=C:\\WINDOWS;C:\\WINDOWS\\COMMAND;C:\\DEV\\BIN;C:\\GAMES
-ECHO RetroOS 98 Developer Workstation Initialized.
+ECHO NostalgiaOS Developer Workstation Initialized.
 ECHO Type HELP for DOS commands or WIN to start Desktop.
 `,
         'C:/CONFIG.SYS': `DEVICE=C:\\WINDOWS\\HIMEM.SYS
@@ -15,9 +15,9 @@ FILES=40
 BUFFERS=20
 `,
         'C:/README.TXT': `====================================================================
-RETROOS 98 — 1990s DEVELOPER WORKSTATION & GAME ENVIRONMENT
+NOSTALGIAOS — 1990s DEVELOPER WORKSTATION & GAME ENVIRONMENT
 ====================================================================
-Welcome to RetroOS 98!
+Welcome to NostalgiaOS!
 
 Explore:
   * Desktop Icons   : Original icons from Windows 95, 98, XP & KolibriOS

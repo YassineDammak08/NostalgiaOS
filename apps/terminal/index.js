@@ -22,8 +22,8 @@
 
         container.innerHTML = `
             <div class="dos-terminal" id="dos-box">
-                <div class="dos-output" id="dos-out">Microsoft(R) Windows 98 / MS-DOS 7.10 [RetroOS Kernel]
-(C)Copyright 1981-1998 RetroOS Systems.
+                <div class="dos-output" id="dos-out">Microsoft(R) Windows 98 / MS-DOS 7.10 [NostalgiaOS Kernel]
+(C)Copyright 1981-1998 NostalgiaOS Systems.
 ${opts.fullScreen ? '\nRunning in MS-DOS Real Mode. Type WIN to return to Windows Desktop.\n' : '\nType HELP for full command list (45+ DOS, FS, Dev & Network commands).\n'}
 </div>
                 <div class="dos-input-row">
@@ -98,7 +98,7 @@ ${opts.fullScreen ? '\nRunning in MS-DOS Real Mode. Type WIN to return to Window
             switch (rawCmd) {
                 case 'HELP':
                     writeOut([
-                        '=== RetroOS MS-DOS / Developer Shell Commands ===',
+                        '=== NostalgiaOS MS-DOS / Developer Shell Commands ===',
                         'FILESYSTEM : DIR [/W], CD, PWD, MD/MKDIR, RD/RMDIR, TYPE/CAT, COPY, MOVE,',
                         '             REN, DEL/RM, TREE, FIND <txt> <file>, TOUCH, EDIT <file>, ATTRIB',
                         'SYSTEM     : VER, SYSINFO, MEM, TASKLIST/PS, TASKKILL <id>, DATE, TIME,',
@@ -249,7 +249,7 @@ ${opts.fullScreen ? '\nRunning in MS-DOS Real Mode. Type WIN to return to Window
                     break;
 
                 case 'VER':
-                    writeOut('Windows 98 [Version 4.10.1998] — RetroOS Developer Kernel');
+                    writeOut('Windows 98 [Version 4.10.1998] — NostalgiaOS Developer Kernel');
                     break;
 
                 case 'SYSINFO': {

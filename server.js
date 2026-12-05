@@ -16,7 +16,7 @@ app.get('/favicon.ico', (_req, res) => {
 
 app.get('/api/system', (_req, res) => {
     res.json({
-        os: 'KolibriOS 0.7.7.0 Web',
+        os: 'NostalgiaOS 98',
         node: process.version,
         platform: process.platform,
         uptimeSec: Math.floor(process.uptime()),
@@ -34,7 +34,7 @@ app.use(
 );
 
 const server = app.listen(port, () => {
-    console.log(`KolibriOS Web running at http://localhost:${port}`);
+    console.log(`NostalgiaOS running at http://localhost:${port}`);
 });
 
 server.on('error', (err) => {

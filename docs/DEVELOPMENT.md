@@ -1,6 +1,6 @@
-# RetroOS 98 Development Guide
+# NostalgiaOS Development Guide
 
-This document explains how to extend **RetroOS 98** with new applications, games, Win32 menus, virtual files, and visual themes while keeping the codebase modular and syntax-checked.
+This document explains how to extend **NostalgiaOS** with new applications, games, Win32 menus, virtual files, and visual themes while keeping the codebase modular and syntax-checked.
 
 ---
 

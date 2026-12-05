@@ -38,7 +38,7 @@
                                 </div>
                                 <div style="flex:1;line-height:1.5;">
                                     <div style="font-weight:bold;">System:</div>
-                                    <div style="padding-left:10px;margin-bottom:6px;">Microsoft Windows 98 / RetroOS<br/>Second Edition<br/>4.10.2222 A</div>
+                                    <div style="padding-left:10px;margin-bottom:6px;">Microsoft Windows 98 / NostalgiaOS<br/>Second Edition<br/>4.10.2222 A</div>
                                     <div style="font-weight:bold;">Registered to:</div>
                                     <div style="padding-left:10px;margin-bottom:6px;">${user}<br/>${st.env.COMPUTERNAME} Workstation</div>
                                     <div style="font-weight:bold;">Computer:</div>

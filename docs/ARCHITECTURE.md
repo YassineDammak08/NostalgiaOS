@@ -1,6 +1,6 @@
-# RetroOS 98 Architecture Guide
+# NostalgiaOS Architecture Guide
 
-RetroOS 98 follows a layered browser architecture separating **hardware/kernel lifecycle**, **virtual storage**, **window management & Win32 UI primitives**, **theming**, and **independent app/game plugins**.
+NostalgiaOS follows a layered browser architecture separating **hardware/kernel lifecycle**, **virtual storage**, **window management & Win32 UI primitives**, **theming**, and **independent app/game plugins**.
 
 ---
 

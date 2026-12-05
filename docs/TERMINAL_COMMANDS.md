@@ -1,4 +1,4 @@
-# RetroOS 98 MS-DOS Shell Reference
+# NostalgiaOS MS-DOS Shell Reference
 
 The terminal (`apps/terminal/index.js`) runs in two modes:
 1. **Windowed MS-DOS Prompt** (`terminal` app — launched from Desktop, Quick Launch, `Start -> Programs -> MS-DOS Prompt`, or `Run -> cmd`).

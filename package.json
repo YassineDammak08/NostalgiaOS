@@ -1,7 +1,7 @@
 {
-  "name": "retro-os-98",
+  "name": "nostalgia-os",
   "version": "2.0.0",
-  "description": "RetroOS 98 — Classic 1990s Windows & KolibriOS web desktop with BIOS/Logon/MS-DOS shell, C/ASM dev studio, 40+ icons, 3D Pinball Space Cadet & 30 retro games",
+  "description": "NostalgiaOS — Classic 1990s Windows & KolibriOS web desktop with BIOS/CMOS Setup, Logon, MS-DOS shell, C/ASM Dev Studio, 3D Pinball Space Cadet, DOOM & 30 retro games",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
